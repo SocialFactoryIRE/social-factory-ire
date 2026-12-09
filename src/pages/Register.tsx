@@ -124,7 +124,7 @@ const Register = () => {
                     value={form.country}
                     onValueChange={(value) => setForm({ ...form, country: value, city: "" })}
                   >
-                    <SelectTrigger id="country" className="text-base p-5">
+                    <SelectTrigger id="country" className="text-base p-5 min-h-[44px]">
                       <SelectValue placeholder="Select your country" />
                     </SelectTrigger>
                     <SelectContent className="max-h-60">
@@ -146,7 +146,7 @@ const Register = () => {
                     onValueChange={(value) => setForm({ ...form, city: value })}
                     disabled={!form.country}
                   >
-                    <SelectTrigger id="city" className="text-base p-5">
+                    <SelectTrigger id="city" className="text-base p-5 min-h-[44px]">
                       <SelectValue placeholder={form.country ? "Select your city" : "Select a country first"} />
                     </SelectTrigger>
                     <SelectContent className="max-h-60">

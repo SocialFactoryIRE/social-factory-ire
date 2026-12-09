@@ -69,10 +69,10 @@ const Index = () => {
             <h1 className="text-foreground animate-fade-in text-5xl md:text-6xl">
               Connection needs a place to happen.
             </h1>
-            <p className="text-xl md:text-2xl mt-8 mb-4 text-ink-soft animate-fade-in font-medium max-w-[70ch] mx-auto">
+            <p className="text-xl md:text-2xl mt-8 mb-4 text-ink-soft animate-fade-in font-medium max-w-[60ch] mx-auto">
               Social Factory is Ireland's first Living Social Infrastructure model: one place to move, make, learn, work, trade and belong.
             </p>
-            <p className="text-lg md:text-xl mb-10 text-ink-soft animate-fade-in max-w-[70ch] mx-auto font-light">
+            <p className="text-lg md:text-xl mb-10 text-ink-soft animate-fade-in max-w-[60ch] mx-auto font-light">
               We're working to bring a heritage industrial building in Blackpool, Cork back into everyday use. Cork aims to be our flagship city.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
@@ -97,7 +97,7 @@ const Index = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-cream mb-6">Loneliness isn't a personal failing.</h2>
-            <p className="text-lg text-cream/90 leading-relaxed mb-10 max-w-[70ch] mx-auto font-light">
+            <p className="text-lg text-cream/90 leading-relaxed mb-10 max-w-[60ch] mx-auto font-light">
               Europe's own research tells us that loneliness, poor mental health, and disconnection are not personal
               failings. They are structural problems that need structural solutions. Social Factory is that solution: a
               permanent, preventative place where people of all ages can belong, participate and thrive.
@@ -156,7 +156,7 @@ const Index = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-12">
             <h2 className="text-foreground">Four Domains of Connection</h2>
-            <p className="text-xl text-ink-soft max-w-[70ch] mx-auto font-light">
+            <p className="text-xl text-ink-soft max-w-[60ch] mx-auto font-light">
               Our programmes are built around four interconnected pillars, each a pathway to belonging.
             </p>
           </div>
@@ -211,7 +211,7 @@ const Index = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-foreground mb-6">Grounded in Science. Aligned with Policy.</h2>
-            <p className="text-lg text-ink-soft mb-10 max-w-[70ch] mx-auto font-light">
+            <p className="text-lg text-ink-soft mb-10 max-w-[60ch] mx-auto font-light">
               Social Factory is built on Planet Youth, Iceland's prevention model that gives young people structured, positive things to do. It is aligned with Ireland's{" "}
               <strong className="text-foreground font-semibold">Pathways to Wellbeing National Mental Health Promotion Plan 2024–2030</strong>{" "}
               and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2024</strong>. Every design choice,
