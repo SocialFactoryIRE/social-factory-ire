@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import logo from "@/assets/social-factory-logo.jpg";
 
 const Footer = () => {
@@ -89,6 +89,17 @@ const Footer = () => {
               <li className="flex items-start space-x-2 text-sm text-cream/60">
                 <Phone aria-hidden="true" className="h-4 w-4 mt-0.5 flex-shrink-0" />
                 <span>+353 85 820 8979</span>
+              </li>
+              <li className="flex items-start space-x-2 text-sm text-cream/60">
+                <Instagram aria-hidden="true" className="h-4 w-4 mt-0.5 flex-shrink-0" />
+                <a
+                  href="https://www.instagram.com/socialfactory_clg/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[44px] inline-flex items-center hover:text-green transition-colors"
+                >
+                  @socialfactory_clg
+                </a>
               </li>
             </ul>
           </div>

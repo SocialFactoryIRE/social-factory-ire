@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { z } from "zod";
 
@@ -272,6 +272,21 @@ const Contact = () => {
                         <p className="text-muted-foreground">
                           +353 85 820 8979
                         </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start space-x-4 p-6 bg-yellow-light rounded-2xl border-2 border-yellow-deep/30">
+                      <Instagram aria-hidden="true" className="h-6 w-6 text-[#7a4f00] flex-shrink-0 mt-1" />
+                      <div>
+                        <h3 className="font-bold text-lg mb-1 text-foreground">Instagram</h3>
+                        <a
+                          href="https://www.instagram.com/socialfactory_clg/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center min-h-[44px] text-muted-foreground hover:text-foreground transition-colors underline"
+                        >
+                          @socialfactory_clg
+                        </a>
                       </div>
                     </div>
                   </div>

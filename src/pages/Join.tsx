@@ -125,9 +125,19 @@ const Join = () => {
                 </Link>
               </div>
 
-              <Link to="/science" className="inline-flex items-center min-h-[44px] gap-1 text-sm text-foreground/70 hover:text-foreground mt-4 underline underline-offset-2">
-                Why we built it this way <ArrowRight aria-hidden="true" className="h-3 w-3" />
-              </Link>
+              <div className="flex flex-col items-center">
+                <Link to="/science" className="inline-flex items-center min-h-[44px] gap-1 text-sm text-foreground/70 hover:text-foreground mt-4 underline underline-offset-2">
+                  Why we built it this way <ArrowRight aria-hidden="true" className="h-3 w-3" />
+                </Link>
+                <a
+                  href="https://www.instagram.com/socialfactory_clg/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center min-h-[44px] gap-1 text-sm text-foreground/70 hover:text-foreground mt-1 underline underline-offset-2"
+                >
+                  Follow us on Instagram <ArrowRight aria-hidden="true" className="h-3 w-3" />
+                </a>
+              </div>
             </div>
 
 
