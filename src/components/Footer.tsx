@@ -4,7 +4,7 @@ import logo from "@/assets/social-factory-logo.jpeg";
 
 const Footer = () => {
   return (
-    <footer className="bg-ink border-t border-ink-soft/20 mt-20">
+    <footer className="bg-ink border-t border-ink-soft/20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
@@ -25,27 +25,27 @@ const Footer = () => {
             <h3 className="font-bold text-cream mb-4 text-base">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/about" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/about" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/programming" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/programming" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   Programming
                 </Link>
               </li>
               <li>
-                <Link to="/science" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/science" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   Science & Research
                 </Link>
               </li>
               <li>
-                <Link to="/governance" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/governance" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   Governance
                 </Link>
               </li>
               <li>
-                <Link to="/neb-festival-questions" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/neb-festival-questions" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   NEB Festival Questions
                 </Link>
               </li>
@@ -57,12 +57,12 @@ const Footer = () => {
             <h3 className="font-bold text-cream mb-4 text-base">Get Involved</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/join" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/join" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   Join Us
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="text-sm text-cream/60 hover:text-green transition-colors">
+                <Link to="/contact" className="text-sm text-cream/60 hover:text-green transition-colors min-h-[44px] inline-flex items-center">
                   Contact
                 </Link>
               </li>

@@ -74,13 +74,15 @@ const NewsletterSignup = () => {
             Get updates on events, programmes and our launch.
           </p>
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+            <label htmlFor="newsletter-email" className="sr-only">Email address</label>
             <Input
+              id="newsletter-email"
               type="email"
               placeholder="Enter your email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="flex-1 bg-cream/10 backdrop-blur-sm border-2 border-cream/30 rounded-2xl h-12 text-base text-cream placeholder:text-cream/50"
+              className="flex-1 bg-cream/10 backdrop-blur-sm border-2 border-cream/30 rounded-2xl h-12 text-base text-cream placeholder:text-cream/70"
             />
             <Button type="submit" size="lg" variant="green" disabled={isSubmitting}>
               {isSubmitting ? "Joining..." : "Get updates"}

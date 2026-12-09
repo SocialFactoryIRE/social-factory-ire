@@ -1,6 +1,7 @@
 import { useState, useMemo } from "react";
 import { useSearchParams, Link, useNavigate } from "react-router-dom";
 import Navbar from "@/components/Navbar";
+import Seo from "@/components/Seo";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -26,7 +27,7 @@ const Register = () => {
   const navigate = useNavigate();
   const { toast } = useToast();
 
-  const [form, setForm] = useState({ displayName: "", email: "", password: "", country: "", city: "" });
+  const [form, setForm] = useState({ displayName: "", email: "", password: "", country: "Ireland", city: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const citiesForCountry = useMemo(() => {
@@ -92,7 +93,9 @@ const Register = () => {
 
   return (
     <div className="min-h-screen">
+      <Seo title="Create your account — Social Factory" description="Create your Social Factory account." path="/register" />
       <Navbar />
+      <main id="main">
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         <div className="geometric-shape shape-circle w-64 h-64 bg-coral/20 top-20 right-10 blur-3xl" />
         <div className="geometric-shape w-40 h-40 bg-mint/30 top-1/3 left-20 rounded-3xl rotate-45" />
@@ -116,18 +119,18 @@ const Register = () => {
                 </div>
 
                 <div>
-                  <Label className="flex items-center gap-2 text-base font-semibold mb-2">
+                  <Label htmlFor="country" className="flex items-center gap-2 text-base font-semibold mb-2">
                     <Globe className="h-4 w-4 text-primary" /> Country
                   </Label>
                   <Select
                     value={form.country}
                     onValueChange={(value) => setForm({ ...form, country: value, city: "" })}
                   >
-                    <SelectTrigger className="text-base p-5">
+                    <SelectTrigger id="country" className="text-base p-5">
                       <SelectValue placeholder="Select your country" />
                     </SelectTrigger>
                     <SelectContent className="max-h-60">
-                      {countriesAndCities.map((c) => (
+                      {[...countriesAndCities].sort((a, b) => (a.country === "Ireland" ? -1 : b.country === "Ireland" ? 1 : 0)).map((c) => (
                         <SelectItem key={c.country} value={c.country}>
                           {c.country}
                         </SelectItem>
@@ -137,7 +140,7 @@ const Register = () => {
                 </div>
 
                 <div>
-                  <Label className="flex items-center gap-2 text-base font-semibold mb-2">
+                  <Label htmlFor="city" className="flex items-center gap-2 text-base font-semibold mb-2">
                     <MapPin className="h-4 w-4 text-primary" /> City
                   </Label>
                   <Select
@@ -145,7 +148,7 @@ const Register = () => {
                     onValueChange={(value) => setForm({ ...form, city: value })}
                     disabled={!form.country}
                   >
-                    <SelectTrigger className="text-base p-5">
+                    <SelectTrigger id="city" className="text-base p-5">
                       <SelectValue placeholder={form.country ? "Select your city" : "Select a country first"} />
                     </SelectTrigger>
                     <SelectContent className="max-h-60">
@@ -185,6 +188,7 @@ const Register = () => {
           </div>
         </div>
       </div>
+      </main>
       <Footer />
     </div>
   );

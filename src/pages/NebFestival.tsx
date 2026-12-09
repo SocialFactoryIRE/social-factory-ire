@@ -152,6 +152,7 @@ const NebFestival = () => {
     <div className="min-h-screen">
       <Seo title="NEB Festival Conversation Cards — Social Factory" description="Flip through our New European Bauhaus Festival conversation cards and share your own answers." path="/neb-festival-questions" />
       <Navbar />
+      <main id="main">
 
       <section className="pt-32 pb-12 bg-warm-white relative overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -223,6 +224,8 @@ const NebFestival = () => {
           )}
         </DialogContent>
       </Dialog>
+
+      </main>
 
       <Footer />
     </div>

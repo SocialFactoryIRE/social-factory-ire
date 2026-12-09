@@ -35,6 +35,7 @@ import NebFestival from "./pages/NebFestival";
 import CheckEmail from "./pages/CheckEmail";
 import OAuthConsent from "./pages/OAuthConsent";
 import NotFound from "./pages/NotFound";
+import BackTheBuilding from "./pages/BackTheBuilding";
 import Chatbot from "@/components/Chatbot";
 
 // Admin imports
@@ -113,6 +114,7 @@ const App = () => (
                 <Route path="/profile" element={<Profile />} />
                 <Route path="/suggested-connects" element={<SuggestedConnects />} />
                 <Route path="/neb-festival-questions" element={<NebFestival />} />
+                <Route path="/back-the-building" element={<BackTheBuilding />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </PageLayout>

@@ -10,6 +10,7 @@ const Science = () => {
     <div className="min-h-screen">
       <Seo title="Our Research — Social Factory" description="The evidence behind Social Factory: loneliness, physical activity and youth wellbeing data from national and EU research." path="/science" />
       <Navbar />
+      <main id="main">
 
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         <div className="geometric-shape shape-circle w-72 h-72 bg-mint/20 -top-36 -left-36 blur-3xl"></div>
@@ -44,7 +45,7 @@ const Science = () => {
 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-sm text-primary hover:underline mt-2" href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">
+                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2" href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">
                 
                 Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2024 · CSO 2025 <ExternalLink className="h-3 w-3" />
               </a>
@@ -127,7 +128,7 @@ const Science = () => {
                 href="https://www.gov.ie/en/publication/pathways-to-wellbeing/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-sm text-primary hover:underline mt-2">
+                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
                 
                 Source: Department of Health, Ireland <ExternalLink className="h-3 w-3" />
               </a>
@@ -136,7 +137,7 @@ const Science = () => {
             <div className="grid md:grid-cols-3 gap-6 mb-10">
               <div className="p-6 bg-card rounded-2xl shadow-soft border-2 border-primary">
                 <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mb-4">
-                  <span className="text-primary font-bold text-lg">1</span>
+                  <span className="text-[#006246] font-bold text-lg">1</span>
                 </div>
                 <h3 className="text-lg font-bold mb-2 text-foreground">Promote Positive Mental Health</h3>
                 <p className="text-sm text-muted-foreground">
@@ -146,7 +147,7 @@ const Science = () => {
               </div>
               <div className="p-6 bg-card rounded-2xl shadow-soft border-2 border-secondary">
                 <div className="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center mb-4">
-                  <span className="text-secondary font-bold text-lg">2</span>
+                  <span className="text-[#006246] font-bold text-lg">2</span>
                 </div>
                 <h3 className="text-lg font-bold mb-2 text-foreground">Reduce Stigma & Increase Access</h3>
                 <p className="text-sm text-muted-foreground">
@@ -186,14 +187,14 @@ const Science = () => {
               <BookOpen className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Planet Youth, Proven at Scale</h2>
               <p className="text-lg text-muted-foreground">
-                Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings. We use it as the closest regional reference, alongside national HBSC Ireland findings, and will add Cork data as it becomes available.
+                Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings. We use it as the closest regional reference and will add Cork data as it becomes available.
 
               </p>
               <a
                 href="https://west.planetyouth.ie"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-sm text-primary hover:underline mt-2">
+                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
                 
                 Source: Planet Youth West Ireland 2024 <ExternalLink className="h-3 w-3" />
               </a>
@@ -336,6 +337,8 @@ const Science = () => {
 
         </div>
       </div>
+
+      </main>
 
       <Footer />
     </div>);

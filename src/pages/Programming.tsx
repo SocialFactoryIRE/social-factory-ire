@@ -1,7 +1,7 @@
 import Seo from "@/components/Seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Palette, Briefcase, Heart, ShoppingBag, Sparkles } from "lucide-react";
+import { Palette, Briefcase, Heart, ShoppingBag } from "lucide-react";
 
 const CARD_STYLES: Record<string, { bg: string; shadow: string; bulletColor: string }> = {
   "bg-sky": { bg: "#c8edfd", shadow: "0 12px 32px rgba(26,159,212,0.18)", bulletColor: "#1a9fd4" },
@@ -51,6 +51,7 @@ const Programming = () => {
   return <div className="min-h-screen">
       <Seo title="Programmes — Social Factory" description="Explore our four domains: Social, Work, Health and Market. Weekly activities for every age, from action sports to markets." path="/programming" />
     <Navbar />
+    <main id="main">
 
     <div className="pt-24 pb-20 relative overflow-hidden">
       {/* Soft radial gradient blobs */}
@@ -70,10 +71,6 @@ const Programming = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* Hero */}
         <div className="max-w-4xl mx-auto text-center mb-20 animate-fade-in">
-          <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full mb-8" style={{ background: "#b8f0e2" }}>
-            <Sparkles className="w-5 h-5" style={{ color: "#007d61" }} />
-            <span className="text-base font-semibold" style={{ color: "#007d61" }}>Four Interconnected Domains</span>
-          </div>
 
           <h1 className="text-4xl md:text-6xl mb-6 text-foreground">
             Community Programming Domains
@@ -178,6 +175,8 @@ const Programming = () => {
 
       </div>
     </div>
+
+    </main>
 
     <Footer />
   </div>;

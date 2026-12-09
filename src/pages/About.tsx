@@ -10,6 +10,7 @@ const About = () => {
   return <div className="min-h-screen">
       <Seo title="About Us — Social Factory" description="Our story, mission and model: a mission-locked social enterprise building a permanent, preventative community hub in Ireland." path="/about" />
       <Navbar />
+      <main id="main">
 
       <div className="pt-24 pb-20 grid-pattern">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,7 +21,7 @@ const About = () => {
               <span className="block text-foreground text-6xl md:text-7xl font-black tracking-tight -mt-2">
                 Reconnecting<br />Society
               </span>
-              <span className="block text-accent text-3xl md:text-4xl font-medium tracking-widest mt-2">
+              <span className="block text-ink-soft text-3xl md:text-4xl font-medium tracking-widest mt-2">
                 through Space, Participation & Design
               </span>
             </h1>
@@ -66,7 +67,7 @@ const About = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   We create spaces where connection happens naturally, through skateboarding, art workshops,
                   wellness programmes, and entrepreneurial collaboration. Structured around the
-                  <strong> Lundy Model of Participation</strong>, our community will have a real voice and real
+                  <strong> Lundy Model of Participation</strong> (a model for giving children and young people a real say), our community will have a real voice and real
                   influence. No forced networking, just authentic, everyday belonging.
                 </p>
               </div>
@@ -303,7 +304,7 @@ const About = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="font-semibold">
-                <Link to="/join">Become a Member</Link>
+                <Link to="/join">Join</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="font-semibold">
                 <Link to="/contact">Get in Touch</Link>
@@ -313,6 +314,8 @@ const About = () => {
 
         </div>
       </div>
+
+      </main>
 
       <Footer />
     </div>;

@@ -7,9 +7,9 @@ import { supabase } from "@/integrations/supabase/client";
 
 const NAV_DOT_COLORS: Record<string, string> = {
   About: "#ffcd1a",
-  Programming: "#f9bb86",
-  "Science & Research": "#1a9fd4",
-  Governance: "#00b389",
+  Programmes: "#f9bb86",
+  Evidence: "#1a9fd4",
+  "Back the Building": "#00b389",
 };
 
 const Navbar = () => {
@@ -58,17 +58,28 @@ const Navbar = () => {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
-    { name: "Programming", path: "/programming" },
-    { name: "Science & Research", path: "/science" },
-    { name: "Governance", path: "/governance" },
+    { name: "Programmes", path: "/programming" },
+    { name: "Evidence", path: "/science" },
+    { name: "Back the Building", path: "/back-the-building" },
     ...(!isLoggedIn ? [{ name: "Join", path: "/join" }] : []),
     ...(!isLoggedIn ? [{ name: "Log In", path: "/login" }] : []),
     { name: "Contact", path: "/contact" },
   ];
 
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location.pathname]);
+
   const isActive = (path: string) => location.pathname === path;
 
   return (
+    <>
+    <a
+      href="#main"
+      className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded-full"
+    >
+      Skip to content
+    </a>
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled ? "bg-cream/[0.92] backdrop-blur-md" : "bg-transparent"
@@ -76,22 +87,23 @@ const Navbar = () => {
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link to="/" className="flex items-center hover:opacity-80 transition-opacity">
+          <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
             <img src={logo} alt="Social Factory" className="h-12 w-12 rounded-full object-cover" />
+            <span className="hidden min-[360px]:inline text-lg text-ink" style={{ fontFamily: "'Zodiak', serif" }}>Social Factory</span>
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-1">
             {navLinks.map((link) => {
               const isJoin = link.name === "Join";
-              const isLogin = link.name === "Log In";
+              const isLogin = false;
               const dotColor = NAV_DOT_COLORS[link.name];
               const active = isActive(link.path);
               return (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`relative flex items-center gap-1.5 px-4 py-2 font-medium transition-all text-sm group whitespace-nowrap ${
+                  className={`relative flex items-center gap-1.5 px-4 py-2 min-h-[44px] font-medium transition-all text-sm group whitespace-nowrap ${
                     isJoin || isLogin
                       ? "bg-green-deep text-white hover:bg-green rounded-full px-5"
                       : active
@@ -161,15 +173,23 @@ const Navbar = () => {
                 )}
               </Link>
             )}
-            <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)}>
-              {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            <Button
+              variant="ghost"
+              size="icon"
+              className="h-11 w-11"
+              onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isOpen}
+              aria-controls="mobile-menu"
+            >
+              {isOpen ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
             </Button>
           </div>
         </div>
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden pb-4 space-y-1 bg-cream/95 backdrop-blur-md rounded-b-2xl px-2">
+          <div id="mobile-menu" className="md:hidden pb-4 space-y-1 bg-cream shadow-lg rounded-b-2xl px-2">
             {navLinks.map((link) => {
               const isJoin = link.name === "Join";
               const dotColor = NAV_DOT_COLORS[link.name];
@@ -210,6 +230,7 @@ const Navbar = () => {
         )}
       </div>
     </nav>
+    </>
   );
 };
 

@@ -6,6 +6,7 @@ const Governance = () => {
   return <div className="min-h-screen">
       <Seo title="Governance — Social Factory" description="How Social Factory is governed: a mission-locked social enterprise with member democracy and NEB Compass principles." path="/governance" />
       <Navbar />
+      <main id="main">
       
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         {/* Background geometric elements */}
@@ -226,6 +227,8 @@ const Governance = () => {
           </div>
         </div>
       </div>
+
+      </main>
 
       <Footer />
     </div>;

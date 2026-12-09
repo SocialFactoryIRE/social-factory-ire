@@ -92,6 +92,7 @@ const Join = () => {
     <div className="min-h-screen">
       <Seo title="Join Social Factory" description="Become a member of Social Factory and help build a community hub where people move, make, create and belong." path="/join" />
       <Navbar />
+      <main id="main">
 
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         <div className="geometric-shape shape-circle w-64 h-64 bg-coral/20 top-20 right-10 blur-3xl"></div>
@@ -123,7 +124,7 @@ const Join = () => {
               <div className="flex justify-center mt-6">
                 <Link to="/register">
                   <Button size="lg" className="font-bold text-base px-8 py-5">
-                    Join <ArrowRight className="h-4 w-4" />
+                    Create your account <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
               </div>
@@ -169,6 +170,8 @@ const Join = () => {
           </div>
         </div>
       </div>
+
+      </main>
 
       <Footer />
     </div>

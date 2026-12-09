@@ -41,6 +41,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.socialfactory.ie/back-the-building</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.socialfactory.ie/neb-festival-questions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

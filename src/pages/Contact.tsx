@@ -1,5 +1,6 @@
 import Seo from "@/components/Seo";
 import { useState, useRef } from "react";
+import { useSearchParams } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -19,10 +20,11 @@ const contactSchema = z.object({
 });
 
 const Contact = () => {
+  const [searchParams] = useSearchParams();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    subject: "",
+    subject: (searchParams.get("subject") ?? "").slice(0, 200),
     message: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -113,6 +115,7 @@ const Contact = () => {
     <div className="min-h-screen">
       <Seo title="Contact Social Factory" description="Get in touch with the Social Factory team in Ireland about membership, partnerships, or visiting." path="/contact" />
       <Navbar />
+      <main id="main">
       
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         {/* Background geometric elements */}
@@ -299,6 +302,8 @@ const Contact = () => {
           </div>
         </div>
       </div>
+
+      </main>
 
       <Footer />
     </div>

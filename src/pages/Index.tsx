@@ -11,19 +11,19 @@ const Index = () => {
   const domains = [
     {
       icon: Palette,
-      title: "Connect",
-      subtitle: "Social",
+      title: "Social",
+      subtitle: "Gather",
       description:
         "Play, culture and events. This is where energy and friendship meet: youth pathways, art, performance and time across generations.",
       bg: "bg-yellow-light",
-      accentColor: "text-yellow-deep",
+      accentColor: "text-[#7a4f00]",
       iconBg: "bg-yellow",
       link: "/programming#social",
     },
     {
       icon: Briefcase,
-      title: "Create",
-      subtitle: "Work",
+      title: "Work",
+      subtitle: "Collaborate",
       description:
         "Co-working, studios, a fab lab and enterprise support. Develop an idea here, test it in the Market, then trade from the building and beyond.",
       bg: "bg-teal-light",
@@ -33,8 +33,8 @@ const Index = () => {
     },
     {
       icon: Heart,
-      title: "Move",
-      subtitle: "Health",
+      title: "Health",
+      subtitle: "Get active & unwind",
       description:
         "Action sports, gym and movement, with wellness studios and an indoor garden to unwind. The Health domain is designed to make prevention part of everyday life, with coaches and health practitioners working side by side.",
       bg: "bg-green-light",
@@ -44,12 +44,12 @@ const Index = () => {
     },
     {
       icon: ShoppingBag,
-      title: "Grow",
-      subtitle: "Market",
+      title: "Market",
+      subtitle: "Trade",
       description:
         "Markets, food and drink (all alcohol-free), and rotating stalls. A low-barrier place to start trading and to celebrate the culture of the place.",
       bg: "bg-peach-light",
-      accentColor: "text-peach-deep",
+      accentColor: "text-[#9a3d12]",
       iconBg: "bg-peach",
       link: "/programming#market",
     },
@@ -59,6 +59,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Seo title="Social Factory — A Community Hub for Connection" description="Social Factory is a community-owned hub tackling loneliness through action sports, creative arts, wellness and local enterprise." path="/" />
       <Navbar />
+      <main id="main">
 
       {/* Hero Section */}
       <section className="pt-32 pb-20 bg-warm-white relative overflow-hidden">
@@ -92,14 +93,13 @@ const Index = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-foreground animate-fade-in text-5xl md:text-6xl">
-              Social Factory
+              Connection needs a place to happen.
             </h1>
             <p className="text-xl md:text-2xl mt-8 mb-4 text-ink-soft animate-fade-in font-medium max-w-[70ch] mx-auto">
-              Where people come together to move, make, create, and belong.
+              Social Factory is Ireland's first Living Social Infrastructure model: one place to move, make, learn, work, trade and belong.
             </p>
             <p className="text-lg md:text-xl mb-10 text-ink-soft animate-fade-in max-w-[70ch] mx-auto font-light">
-              1 in 5 people in Ireland feel lonely most or all of the time — the highest rate in the EU. Social Factory
-              is the structural response: permanent, preventative, community-owned.
+              We're working to bring a heritage industrial building in Blackpool, Cork back into everyday use. Cork aims to be our flagship city.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
               <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#c2410c] hover:bg-[#9a3412] text-white border-transparent" asChild>
@@ -107,8 +107,8 @@ const Index = () => {
                   Join <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Link to="/about" className="text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center justify-center">
-                Read our story
+              <Link to="/back-the-building" className="text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center justify-center">
+                Back the building
               </Link>
             </div>
 
@@ -116,7 +116,7 @@ const Index = () => {
         </div>
 
         <div className="curve-divider bottom-0">
-          <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
+          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
             <path d="M0,0 C300,100 900,100 1200,0 L1200,120 L0,120 Z" className="fill-cream"></path>
           </svg>
         </div>
@@ -147,7 +147,7 @@ const Index = () => {
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-12 py-4">
-              <Link to="/science" className="block text-center group">
+              <div className="block text-center group">
                 <div
                   className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
                   style={{ fontFamily: "'Zodiak', serif" }}
@@ -156,8 +156,8 @@ const Index = () => {
                 </div>
                 <p className="text-sm text-cream/90 font-medium">feel lonely most or all of the time — highest in the EU</p>
                 <p className="text-xs text-cream/60 mt-1">EU Loneliness Survey (JRC), 2022</p>
-              </Link>
-              <Link to="/science" className="block text-center group">
+              </div>
+              <div className="block text-center group">
                 <div
                   className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
                   style={{ fontFamily: "'Zodiak', serif" }}
@@ -166,17 +166,17 @@ const Index = () => {
                 </div>
                 <p className="text-sm text-cream/90 font-medium">of adults meet the physical activity guidelines, down from 46% in 2019</p>
                 <p className="text-xs text-cream/60 mt-1">Healthy Ireland Survey 2024</p>
-              </Link>
-              <Link to="/science" className="block text-center group">
+              </div>
+              <div className="block text-center group">
                 <div
                   className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
                   style={{ fontFamily: "'Zodiak', serif" }}
                 >
                   36%
                 </div>
-                <p className="text-sm text-cream/90 font-medium">of children show low mood or risk of depression (WHO-5)</p>
+                <p className="text-sm text-cream/90 font-medium">of children show low mood or risk of depression on a standard wellbeing score (WHO-5)</p>
                 <p className="text-xs text-cream/60 mt-1">HBSC Ireland 2022</p>
-              </Link>
+              </div>
             </div>
 
             <Button
@@ -192,7 +192,7 @@ const Index = () => {
         </div>
 
         <div className="curve-divider bottom-0">
-          <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
+          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
             <path d="M0,60 Q300,0 600,60 T1200,60 L1200,120 L0,120 Z" className="fill-cream"></path>
           </svg>
         </div>
@@ -237,9 +237,36 @@ const Index = () => {
         </div>
 
         <div className="curve-divider bottom-0">
-          <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
+          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
             <path d="M0,0 C400,120 800,120 1200,0 L1200,120 L0,120 Z" className="fill-warm-white"></path>
           </svg>
+        </div>
+      </section>
+
+      {/* Where we are now */}
+      <section className="py-20 bg-warm-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-foreground mb-8">Where we are now</h2>
+            <ol className="border-l-2 border-ink/20 space-y-6">
+              {[
+                ["Sept 2025", "Social Factory CLG registered (CRO no. 796481)"],
+                ["2026", "Presented the model at the New European Bauhaus Festival"],
+                ["Sept 2026", "Founder completed the ESIC Social Innovation Accelerator (Erasmus+)"],
+                ["Nov 2026", "Started Social Entrepreneurs Ireland's Ideas Academy"],
+                ["Dec 2026", "Partner, with Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe proposal"],
+                ["Next", "Securing a heritage industrial building in Blackpool, Cork. Opening date to be confirmed once the building is secured."],
+              ].map(([date, text]) => (
+                <li key={date + text} className="grid sm:grid-cols-[8rem_1fr] gap-1 sm:gap-6 pl-6">
+                  <span className="font-semibold text-ink">{date}</span>
+                  <span className="text-ink-soft">{text}</span>
+                </li>
+              ))}
+            </ol>
+            <Link to="/back-the-building" className="mt-8 text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center">
+              Back the building →
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -262,13 +289,10 @@ const Index = () => {
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-foreground mb-6">Grounded in Science. Aligned with Policy.</h2>
             <p className="text-lg text-ink-soft mb-10 max-w-[70ch] mx-auto font-light">
-              Social Factory is built on the Planet Youth model, aligned with Ireland's
-              <strong className="text-foreground font-semibold">
-                {" "}
-                Pathways to Wellbeing National Mental Health Promotion Plan 2024–2030
-              </strong>
-              , and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2024</strong>. Every design
-              choice, from our social prescribing membership tier to our cross-domain programming, is evidence-led.
+              Social Factory is built on Planet Youth, Iceland's prevention model that gives young people structured, positive things to do. It is aligned with Ireland's{" "}
+              <strong className="text-foreground font-semibold">Pathways to Wellbeing National Mental Health Promotion Plan 2024–2030</strong>{" "}
+              and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2024</strong>. Every design choice,
+              from our social prescribing membership tier (where GPs can refer people to community activity) to how the four domains connect, is evidence-led.
             </p>
             <div className="grid md:grid-cols-3 gap-6 mt-8">
               <div className="p-8 rounded-[20px] bg-teal-light border-2 border-teal-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
@@ -276,7 +300,7 @@ const Index = () => {
                   Planet Youth
                 </div>
                 <p className="text-sm text-ink-soft font-medium">
-                  Proven model for youth wellbeing & community resilience
+                  Iceland's youth prevention model, in use since 1998
                 </p>
               </div>
               <div className="p-8 rounded-[20px] bg-green-light border-2 border-green-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
@@ -288,11 +312,11 @@ const Index = () => {
                 </p>
               </div>
               <div className="p-8 rounded-[20px] bg-yellow-light border-2 border-yellow-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
-                <div className="text-3xl font-bold text-yellow-deep mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
-                  NEB Aligned
+                <div className="text-3xl font-bold text-[#7a4f00] mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
+                  New European Bauhaus
                 </div>
                 <p className="text-sm text-ink-soft font-medium">
-                  New European Bauhaus: sustainability, inclusion & beauty
+                  The EU movement for places that are sustainable, inclusive and beautiful
                 </p>
               </div>
             </div>
@@ -307,6 +331,8 @@ const Index = () => {
 
       {/* Newsletter CTA */}
       <NewsletterSignup />
+
+      </main>
 
       <Footer />
     </div>

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Navbar from "@/components/Navbar";
+import Seo from "@/components/Seo";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -64,7 +65,9 @@ const Login = () => {
 
   return (
     <div className="min-h-screen">
+      <Seo title="Log in — Social Factory" description="Log in to your Social Factory account." path="/login" />
       <Navbar />
+      <main id="main">
       <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
         <div className="geometric-shape shape-circle w-52 h-52 bg-teal/20 bottom-1/4 right-1/4 blur-2xl" />
         <div className="geometric-shape w-36 h-36 bg-yellow/30 bottom-32 left-10 rounded-2xl -rotate-12" />
@@ -111,6 +114,7 @@ const Login = () => {
           </div>
         </div>
       </div>
+      </main>
       <Footer />
     </div>
   );
