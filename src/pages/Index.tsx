@@ -57,7 +57,7 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
-      <Seo title="Social Factory — A Community Hub for Connection" description="Social Factory is a community-owned hub tackling loneliness through action sports, creative arts, wellness and local enterprise." path="/" />
+      <Seo title="Social Factory — A Community Hub for Connection" description="Social Factory is Ireland's first Living Social Infrastructure model: a place to connect through action sports, creative arts, wellness and local enterprise." path="/" />
       <Navbar />
       <main id="main">
 
@@ -78,7 +78,7 @@ const Index = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
               <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#c2410c] hover:bg-[#9a3412] text-white border-transparent" asChild>
                 <Link to="/join">
-                  Join <ArrowRight className="ml-2 h-5 w-5" />
+                  Join <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
               <Link to="/back-the-building" className="text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center justify-center">
@@ -100,7 +100,7 @@ const Index = () => {
             <p className="text-lg text-cream/90 leading-relaxed mb-10 max-w-[70ch] mx-auto font-light">
               Europe's own research tells us that loneliness, poor mental health, and disconnection are not personal
               failings. They are structural problems that need structural solutions. Social Factory is that solution: a
-              permanent, preventative, community-owned hub where people of all ages can belong, participate, and thrive.
+              permanent, preventative place where people of all ages can belong, participate and thrive.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-12 py-4">
@@ -142,7 +142,7 @@ const Index = () => {
               className="font-semibold bg-cream text-ink border-2 border-cream hover:bg-cream/90  transition-all duration-300 text-lg rounded-full"
             >
               <Link to="/science">
-                See the Evidence <ArrowRight className="ml-2 h-5 w-5" />
+                See the Evidence <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>
@@ -170,7 +170,7 @@ const Index = () => {
           <div className="text-center mt-12">
             <Button asChild size="lg" className="font-semibold">
               <Link to="/programming">
-                Explore Our Programmes <ArrowRight className="ml-2 h-4 w-4" />
+                Explore Our Programmes <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </div>
@@ -245,7 +245,7 @@ const Index = () => {
             </div>
             <Button asChild size="lg" className="mt-10 font-semibold">
               <Link to="/science">
-                Explore Our Research <ArrowRight className="ml-2 h-4 w-4" />
+                Explore Our Research <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </div>

@@ -111,14 +111,14 @@ const Register = () => {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <Label htmlFor="displayName" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <User className="h-4 w-4 text-primary" /> Display Name
+                    <User aria-hidden="true" className="h-4 w-4 text-primary" /> Display Name
                   </Label>
                   <Input id="displayName" name="displayName" value={form.displayName} onChange={handleChange} placeholder="Your name" required className="text-base p-5" />
                 </div>
 
                 <div>
                   <Label htmlFor="country" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <Globe className="h-4 w-4 text-primary" /> Country
+                    <Globe aria-hidden="true" className="h-4 w-4 text-primary" /> Country
                   </Label>
                   <Select
                     value={form.country}
@@ -139,7 +139,7 @@ const Register = () => {
 
                 <div>
                   <Label htmlFor="city" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <MapPin className="h-4 w-4 text-primary" /> City
+                    <MapPin aria-hidden="true" className="h-4 w-4 text-primary" /> City
                   </Label>
                   <Select
                     value={form.city}
@@ -161,14 +161,14 @@ const Register = () => {
 
                 <div>
                   <Label htmlFor="email" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <Mail className="h-4 w-4 text-primary" /> Email
+                    <Mail aria-hidden="true" className="h-4 w-4 text-primary" /> Email
                   </Label>
                   <Input id="email" name="email" type="email" value={form.email} onChange={handleChange} placeholder="you@example.com" required className="text-base p-5" />
                 </div>
 
                 <div>
                   <Label htmlFor="password" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <Lock className="h-4 w-4 text-primary" /> Password
+                    <Lock aria-hidden="true" className="h-4 w-4 text-primary" /> Password
                   </Label>
                   <Input id="password" name="password" type="password" value={form.password} onChange={handleChange} placeholder="Min 8 characters" required className="text-base p-5" />
                 </div>
@@ -180,7 +180,7 @@ const Register = () => {
 
               <p className="text-center text-muted-foreground mt-6">
                 Already have an account?{" "}
-                <Link to="/login" className="text-primary font-semibold hover:underline">Log in</Link>
+                <Link to="/login" className="inline-flex items-center min-h-[44px] text-primary font-semibold hover:underline">Log in</Link>
               </p>
             </div>
           </div>

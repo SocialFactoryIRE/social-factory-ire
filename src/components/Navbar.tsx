@@ -76,7 +76,7 @@ const Navbar = () => {
     <>
     <a
       href="#main"
-      className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-ink focus:text-cream focus:px-4 focus:py-2 focus:rounded-full"
+      className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-ink focus:text-cream focus:px-4 focus:py-3 focus:rounded-full"
     >
       Skip to content
     </a>
@@ -141,7 +141,7 @@ const Navbar = () => {
                     />
                   ) : (
                     <div className="h-9 w-9 rounded-full bg-green flex items-center justify-center">
-                      <User className="h-5 w-5 text-white" />
+                      <User aria-hidden="true" className="h-5 w-5 text-white" />
                     </div>
                   )}
                 </Link>
@@ -149,8 +149,9 @@ const Navbar = () => {
                   onClick={handleLogout}
                   className="p-2 rounded-full text-foreground/60 hover:text-foreground hover:bg-cream transition-all"
                   title="Log out"
+                  aria-label="Log out"
                 >
-                  <LogOut className="h-4 w-4" />
+                  <LogOut aria-hidden="true" className="h-4 w-4" />
                 </button>
               </div>
             )}
@@ -168,7 +169,7 @@ const Navbar = () => {
                   />
                 ) : (
                   <div className="h-9 w-9 rounded-full bg-green flex items-center justify-center">
-                    <User className="h-5 w-5 text-white" />
+                    <User aria-hidden="true" className="h-5 w-5 text-white" />
                   </div>
                 )}
               </Link>
@@ -222,7 +223,7 @@ const Navbar = () => {
                 onClick={handleLogout}
                 className="flex items-center gap-2 px-5 py-3 rounded-full font-medium text-base text-foreground/70 hover:text-foreground transition-all w-full"
               >
-                <LogOut className="h-4 w-4" />
+                <LogOut aria-hidden="true" className="h-4 w-4" />
                 Log Out
               </button>
             )}

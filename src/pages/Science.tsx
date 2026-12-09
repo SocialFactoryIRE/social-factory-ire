@@ -31,7 +31,7 @@ const Science = () => {
           {/* Ireland's Data, Healthy Ireland 2024 */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <TrendingUp className="h-16 w-16 mx-auto mb-6 text-coral" />
+              <TrendingUp aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-coral" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Ireland's Wellbeing Crisis</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Drawn from national Irish research — the EU Loneliness Survey (JRC), Healthy Ireland 2024, and the CSO Irish Health Survey 2025.
@@ -42,7 +42,7 @@ const Science = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2" href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">
                 
-                Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2024 · CSO 2025 <ExternalLink className="h-3 w-3" />
+                Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2024 · CSO 2025 <ExternalLink aria-hidden="true" className="h-3 w-3" />
               </a>
             </div>
 
@@ -113,7 +113,7 @@ const Science = () => {
           {/* Pathways to Wellbeing */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <Award className="h-16 w-16 mx-auto mb-6 text-secondary" />
+              <Award aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-secondary" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Aligned with National Policy</h2>
               <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
                 Social Factory is designed in direct alignment with <strong>Pathways to Wellbeing:
@@ -125,7 +125,7 @@ const Science = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
                 
-                Source: Department of Health, Ireland <ExternalLink className="h-3 w-3" />
+                Source: Department of Health, Ireland <ExternalLink aria-hidden="true" className="h-3 w-3" />
               </a>
             </div>
 
@@ -179,7 +179,7 @@ const Science = () => {
           {/* Planet Youth */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <BookOpen className="h-16 w-16 mx-auto mb-6 text-accent" />
+              <BookOpen aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Planet Youth, Proven at Scale</h2>
               <p className="text-lg text-muted-foreground">
                 Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings. We use it as the closest regional reference and will add Cork data as it becomes available.
@@ -191,7 +191,7 @@ const Science = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
                 
-                Source: Planet Youth West Ireland 2024 <ExternalLink className="h-3 w-3" />
+                Source: Planet Youth West Ireland 2024 <ExternalLink aria-hidden="true" className="h-3 w-3" />
               </a>
             </div>
 
@@ -256,7 +256,7 @@ const Science = () => {
           <div className="max-w-5xl mx-auto mb-20">
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-card p-8 rounded-2xl shadow-soft border-2 border-primary">
-                <BookOpen className="h-12 w-12 mb-4 text-primary" />
+                <BookOpen aria-hidden="true" className="h-12 w-12 mb-4 text-primary" />
                 <h2 className="text-2xl font-bold mb-4 text-foreground">New European Bauhaus</h2>
                 <p className="text-muted-foreground leading-relaxed">
                   Social Factory aligns with the EU's New European Bauhaus initiative, integrating
@@ -266,7 +266,7 @@ const Science = () => {
                 </p>
               </div>
               <div className="bg-card p-8 rounded-2xl shadow-soft border-2 border-secondary">
-                <Users className="h-12 w-12 mb-4 text-secondary" />
+                <Users aria-hidden="true" className="h-12 w-12 mb-4 text-secondary" />
                 <h2 className="text-2xl font-bold mb-4 text-foreground">Lundy Model of Participation</h2>
                 <p className="text-muted-foreground leading-relaxed">
                   Our approach to community engagement is structured around the Lundy Model of Participation  
@@ -281,7 +281,7 @@ const Science = () => {
           {/* Impact Measurement */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="bg-yellow-light p-12 rounded-3xl shadow-hover">
-              <Users className="h-16 w-16 mb-6 text-foreground" />
+              <Users aria-hidden="true" className="h-16 w-16 mb-6 text-foreground" />
               <h2 className="text-3xl font-bold mb-6 text-foreground">How We Measure Impact</h2>
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-primary">

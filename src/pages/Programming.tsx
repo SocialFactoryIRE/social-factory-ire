@@ -82,7 +82,7 @@ const Programming = () => {
                       className="w-24 h-24 flex items-center justify-center"
                       style={{ background: iconBg, borderRadius: 16 }}
                     >
-                      <program.icon className="h-12 w-12 text-foreground" />
+                      <program.icon aria-hidden="true" className="h-12 w-12 text-foreground" />
                     </div>
                     <h2 className="text-5xl text-foreground group-hover:text-primary transition-colors duration-300">
                       {program.title}

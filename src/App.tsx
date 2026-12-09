@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -6,49 +7,49 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ScrollToTop from "@/components/ScrollToTop";
 import PageLayout from "@/components/PageLayout";
 import Index from "./pages/Index";
-import About from "./pages/About";
-import Programming from "./pages/Programming";
-import Science from "./pages/Science";
-import Join from "./pages/Join";
-import Register from "./pages/Register";
-import Login from "./pages/Login";
-import AuthCallback from "./pages/AuthCallback";
-import ForgotPassword from "./pages/ForgotPassword";
-import ResetPassword from "./pages/ResetPassword";
-import Onboarding from "./pages/Onboarding";
-import TownHall from "./pages/TownHall";
-import Noticeboard from "./pages/Noticeboard";
-import LocalNoticeboard from "./pages/LocalNoticeboard";
-import Contact from "./pages/Contact";
-import Governance from "./pages/Governance";
-import SocialLab from "./pages/SocialLab";
-import PersonalityTest from "./pages/PersonalityTest";
-import PersonalityResult from "./pages/PersonalityResult";
-import CultureTest from "./pages/CultureTest";
-import CultureResult from "./pages/CultureResult";
-import Democracy from "./pages/Democracy";
-import ProposalDetail from "./pages/ProposalDetail";
-import Research from "./pages/Research";
-import Profile from "./pages/Profile";
-import SuggestedConnects from "./pages/SuggestedConnects";
-import NebFestival from "./pages/NebFestival";
-import CheckEmail from "./pages/CheckEmail";
-import OAuthConsent from "./pages/OAuthConsent";
-import NotFound from "./pages/NotFound";
-import BackTheBuilding from "./pages/BackTheBuilding";
+const About = lazy(() => import("./pages/About"));
+const Programming = lazy(() => import("./pages/Programming"));
+const Science = lazy(() => import("./pages/Science"));
+const Join = lazy(() => import("./pages/Join"));
+const Register = lazy(() => import("./pages/Register"));
+const Login = lazy(() => import("./pages/Login"));
+const AuthCallback = lazy(() => import("./pages/AuthCallback"));
+const ForgotPassword = lazy(() => import("./pages/ForgotPassword"));
+const ResetPassword = lazy(() => import("./pages/ResetPassword"));
+const Onboarding = lazy(() => import("./pages/Onboarding"));
+const TownHall = lazy(() => import("./pages/TownHall"));
+const Noticeboard = lazy(() => import("./pages/Noticeboard"));
+const LocalNoticeboard = lazy(() => import("./pages/LocalNoticeboard"));
+const Contact = lazy(() => import("./pages/Contact"));
+const Governance = lazy(() => import("./pages/Governance"));
+const SocialLab = lazy(() => import("./pages/SocialLab"));
+const PersonalityTest = lazy(() => import("./pages/PersonalityTest"));
+const PersonalityResult = lazy(() => import("./pages/PersonalityResult"));
+const CultureTest = lazy(() => import("./pages/CultureTest"));
+const CultureResult = lazy(() => import("./pages/CultureResult"));
+const Democracy = lazy(() => import("./pages/Democracy"));
+const ProposalDetail = lazy(() => import("./pages/ProposalDetail"));
+const Research = lazy(() => import("./pages/Research"));
+const Profile = lazy(() => import("./pages/Profile"));
+const SuggestedConnects = lazy(() => import("./pages/SuggestedConnects"));
+const NebFestival = lazy(() => import("./pages/NebFestival"));
+const CheckEmail = lazy(() => import("./pages/CheckEmail"));
+const OAuthConsent = lazy(() => import("./pages/OAuthConsent"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const BackTheBuilding = lazy(() => import("./pages/BackTheBuilding"));
 import Chatbot from "@/components/Chatbot";
 
 // Admin imports
 import AdminGuard from "@/components/admin/AdminGuard";
 import AdminLayout from "@/components/admin/AdminLayout";
-import AdminLogin from "@/pages/admin/AdminLogin";
-import AdminDashboard from "@/pages/admin/AdminDashboard";
-import AdminLeads from "@/pages/admin/AdminLeads";
-import AdminPages from "@/pages/admin/AdminPages";
-import AdminBlog from "@/pages/admin/AdminBlog";
-import AdminMedia from "@/pages/admin/AdminMedia";
-import AdminUsers from "@/pages/admin/AdminUsers";
-import AdminSettings from "@/pages/admin/AdminSettings";
+const AdminLogin = lazy(() => import("@/pages/admin/AdminLogin"));
+const AdminDashboard = lazy(() => import("@/pages/admin/AdminDashboard"));
+const AdminLeads = lazy(() => import("@/pages/admin/AdminLeads"));
+const AdminPages = lazy(() => import("@/pages/admin/AdminPages"));
+const AdminBlog = lazy(() => import("@/pages/admin/AdminBlog"));
+const AdminMedia = lazy(() => import("@/pages/admin/AdminMedia"));
+const AdminUsers = lazy(() => import("@/pages/admin/AdminUsers"));
+const AdminSettings = lazy(() => import("@/pages/admin/AdminSettings"));
 import { HelmetProvider } from "react-helmet-async";
 
 const queryClient = new QueryClient();
@@ -61,6 +62,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <Suspense fallback={<div className="min-h-screen bg-cream" />}>
         <Routes>
           {/* Admin routes - no navbar/footer/background */}
           <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
@@ -120,6 +122,7 @@ const App = () => (
             </PageLayout>
           } />
         </Routes>
+        </Suspense>
         <Chatbot />
       </BrowserRouter>
     </TooltipProvider>

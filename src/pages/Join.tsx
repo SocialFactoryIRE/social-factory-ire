@@ -120,13 +120,13 @@ const Join = () => {
               <div className="flex justify-center mt-6">
                 <Link to="/register">
                   <Button size="lg" className="font-bold text-base px-8 py-5">
-                    Create your account <ArrowRight className="h-4 w-4" />
+                    Create your account <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </Button>
                 </Link>
               </div>
 
-              <Link to="/science" className="inline-flex items-center gap-1 text-sm text-foreground/70 hover:text-foreground mt-4 underline underline-offset-2">
-                Why we built it this way <ArrowRight className="h-3 w-3" />
+              <Link to="/science" className="inline-flex items-center min-h-[44px] gap-1 text-sm text-foreground/70 hover:text-foreground mt-4 underline underline-offset-2">
+                Why we built it this way <ArrowRight aria-hidden="true" className="h-3 w-3" />
               </Link>
             </div>
 

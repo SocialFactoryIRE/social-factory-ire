@@ -81,14 +81,14 @@ const Login = () => {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div>
                   <Label htmlFor="email" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <Mail className="h-4 w-4 text-primary" /> Email
+                    <Mail aria-hidden="true" className="h-4 w-4 text-primary" /> Email
                   </Label>
                   <Input id="email" name="email" type="email" value={form.email} onChange={handleChange} placeholder="you@example.com" required className="text-base p-5" />
                 </div>
 
                 <div>
                   <Label htmlFor="password" className="flex items-center gap-2 text-base font-semibold mb-2">
-                    <Lock className="h-4 w-4 text-primary" /> Password
+                    <Lock aria-hidden="true" className="h-4 w-4 text-primary" /> Password
                   </Label>
                   <Input id="password" name="password" type="password" value={form.password} onChange={handleChange} placeholder="Your password" required className="text-base p-5" />
                 </div>

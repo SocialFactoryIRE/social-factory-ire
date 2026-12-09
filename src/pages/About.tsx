@@ -18,7 +18,7 @@ const About = () => {
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <h1 className="text-5xl md:text-6xl font-bold mb-6 text-center leading-tight">
-              <span className="block text-foreground text-6xl md:text-7xl font-black tracking-tight -mt-2">
+              <span className="block text-foreground text-5xl sm:text-6xl md:text-7xl break-words font-black tracking-tight -mt-2">
                 Reconnecting<br />Society
               </span>
               <span className="block text-ink-soft text-3xl md:text-4xl font-medium tracking-widest mt-2">
@@ -49,20 +49,20 @@ const About = () => {
                   "I'm on a mission to reconnect society by creating spaces and systems where vulnerable
                   communities can belong, participate, and thrive."
                 </p>
-                <p className="text-foreground/60 text-sm mt-3">Jason O'Donovan, Founder, Social Factory CLG</p>
+                <p className="text-foreground/80 text-sm mt-3">Jason O'Donovan, Founder, Social Factory CLG</p>
               </div>
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
               <div className="p-8 bg-card rounded-2xl shadow-soft border-2 border-primary">
-                <Heart className="h-12 w-12 mb-4 text-primary" />
+                <Heart aria-hidden="true" className="h-12 w-12 mb-4 text-primary" />
                 <h3 className="text-2xl font-bold mb-3">Why It Matters</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   The <strong>EU Loneliness Survey</strong> found 1 in 5 people in Ireland feel lonely most or all of the time — the highest rate in the EU. The US Surgeon General (2023) found loneliness carries a mortality risk comparable to smoking up to 15 cigarettes a day. These are not personal failings; they are structural problems that demand structural solutions.
                 </p>
               </div>
               <div className="p-8 bg-card rounded-2xl shadow-soft border-2 border-secondary">
-                <Users className="h-12 w-12 mb-4 text-secondary" />
+                <Users aria-hidden="true" className="h-12 w-12 mb-4 text-secondary" />
                 <h3 className="text-2xl font-bold mb-3">Our Approach</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   We create spaces where connection happens naturally, through skateboarding, art workshops,
@@ -77,7 +77,7 @@ const About = () => {
           {/* New European Bauhaus */}
           <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <Globe className="h-16 w-16 mx-auto mb-6 text-accent" />
+              <Globe aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">
                 Aligned with New European Bauhaus
               </h2>
@@ -114,7 +114,7 @@ const About = () => {
           {/* Values */}
           <div className="max-w-4xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <Sparkles className="h-16 w-16 mx-auto mb-6 text-primary" />
+              <Sparkles aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-primary" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Our Values</h2>
             </div>
 
@@ -154,7 +154,7 @@ const About = () => {
           {/* Challenges vs Our Response */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <Shield className="h-16 w-16 mx-auto mb-6 text-coral" />
+              <Shield aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-coral" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Challenge vs Response</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Europe's social challenges are well documented. Here's how Social Factory responds.

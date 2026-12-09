@@ -242,7 +242,7 @@ const Contact = () => {
                   <h2 className="text-2xl font-bold mb-6 text-foreground">Contact Information</h2>
                   <div className="space-y-6">
                     <div className="flex items-start space-x-4 p-6 bg-teal-light rounded-2xl border-2 border-teal-deep/30">
-                      <MapPin className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                      <MapPin aria-hidden="true" className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-bold text-lg mb-1 text-foreground">Location</h3>
                         <p className="text-muted-foreground">
@@ -253,12 +253,12 @@ const Contact = () => {
                     </div>
 
                     <div className="flex items-start space-x-4 p-6 bg-green-light rounded-2xl border-2 border-green-deep/30">
-                      <Mail className="h-6 w-6 text-secondary flex-shrink-0 mt-1" />
+                      <Mail aria-hidden="true" className="h-6 w-6 text-secondary flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-bold text-lg mb-1 text-foreground">Email</h3>
                         <a 
                           href="mailto:jason@socialfactory.ie" 
-                          className="text-muted-foreground hover:text-foreground transition-colors underline"
+                          className="inline-flex items-center min-h-[44px] text-muted-foreground hover:text-foreground transition-colors underline"
                         >
                           jason@socialfactory.ie
                         </a>
@@ -266,7 +266,7 @@ const Contact = () => {
                     </div>
 
                     <div className="flex items-start space-x-4 p-6 bg-peach-light rounded-2xl border-2 border-peach-deep/30">
-                      <Phone className="h-6 w-6 text-peach-deep flex-shrink-0 mt-1" />
+                      <Phone aria-hidden="true" className="h-6 w-6 text-peach-deep flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-bold text-lg mb-1 text-foreground">Phone</h3>
                         <p className="text-muted-foreground">

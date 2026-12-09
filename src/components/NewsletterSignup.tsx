@@ -66,7 +66,7 @@ const NewsletterSignup = () => {
     <section className="py-20 bg-ink">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-2xl mx-auto">
-          <Mail className="h-16 w-16 mx-auto mb-6 text-green" />
+          <Mail aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-green" />
           <h2 className="text-cream mb-4">
             Be part of it from the start
           </h2>
@@ -82,9 +82,9 @@ const NewsletterSignup = () => {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="flex-1 bg-cream/10 backdrop-blur-sm border-2 border-cream/30 rounded-2xl h-12 text-base text-cream placeholder:text-cream/70"
+              className="flex-1 bg-cream/10 backdrop-blur-sm border-2 border-cream/30 rounded-2xl h-12 min-h-[44px] text-base text-cream placeholder:text-cream/70"
             />
-            <Button type="submit" size="lg" variant="green" disabled={isSubmitting}>
+            <Button type="submit" size="lg" variant="green" className="min-h-[44px]" disabled={isSubmitting}>
               {isSubmitting ? "Joining..." : "Get updates"}
             </Button>
           </form>

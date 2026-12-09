@@ -163,6 +163,11 @@
   }
 }
 
+@layer base {
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+}
+
 @layer components {
   /* Color Block Accents */
   .color-block {

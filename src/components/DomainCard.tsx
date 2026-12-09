@@ -21,7 +21,7 @@ const DomainCard = ({ icon: Icon, title, subtitle, description, bg, accentColor,
         {/* Icon + heading on the same row */}
         <div className="flex items-center gap-4 mb-4">
           <div className={`w-16 h-16 shrink-0 rounded-[20px] ${iconBg} flex items-center justify-center transition-all duration-300`}>
-            <Icon className="h-8 w-8 text-ink" />
+            <Icon aria-hidden="true" className="h-8 w-8 text-ink" />
           </div>
           <div className="min-w-0">
             <h3 className={`${accentColor} leading-tight`}>{title}</h3>

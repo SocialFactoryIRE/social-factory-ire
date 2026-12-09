@@ -154,7 +154,7 @@ const Chatbot = () => {
         )}
         aria-label={open ? "Close chat" : "Open chat"}
       >
-        {open ? <X className="h-6 w-6" /> : <MessageCircle className="h-6 w-6" />}
+        {open ? <X aria-hidden="true" className="h-6 w-6" /> : <MessageCircle aria-hidden="true" className="h-6 w-6" />}
       </button>
 
       {/* Chat panel */}
@@ -164,7 +164,7 @@ const Chatbot = () => {
         >
           {/* Header */}
           <div className="flex items-center gap-3 bg-green-deep px-5 py-4">
-            <Bot className="h-6 w-6 text-cream" />
+            <Bot aria-hidden="true" className="h-6 w-6 text-cream" />
             <div>
               <p className="font-bold text-cream text-sm">Social Factory Assistant</p>
               <p className="text-cream/80 text-xs">Ask me anything</p>
@@ -177,7 +177,7 @@ const Chatbot = () => {
               <div key={i} className={cn("flex gap-2", msg.role === "user" ? "justify-end" : "justify-start")}>
                 {msg.role === "assistant" && (
                   <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
-                    <Bot className="h-4 w-4" />
+                    <Bot aria-hidden="true" className="h-4 w-4" />
                   </div>
                 )}
                 <div
@@ -198,7 +198,7 @@ const Chatbot = () => {
                 </div>
                 {msg.role === "user" && (
                   <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-green text-cream">
-                    <User className="h-4 w-4" />
+                    <User aria-hidden="true" className="h-4 w-4" />
                   </div>
                 )}
               </div>
@@ -206,7 +206,7 @@ const Chatbot = () => {
             {isLoading && messages[messages.length - 1]?.role !== "assistant" && (
               <div className="flex gap-2">
                 <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
-                  <Bot className="h-4 w-4" />
+                  <Bot aria-hidden="true" className="h-4 w-4" />
                 </div>
                 <div className="rounded-2xl bg-muted px-4 py-2.5 text-sm text-muted-foreground">
                   Thinking…
@@ -233,9 +233,10 @@ const Chatbot = () => {
               size="icon"
               variant="green"
               className="h-9 w-9 rounded-full"
+              aria-label="Send message"
               disabled={!input.trim() || isLoading}
             >
-              <Send className="h-4 w-4" />
+              <Send aria-hidden="true" className="h-4 w-4" />
             </Button>
           </form>
         </div>

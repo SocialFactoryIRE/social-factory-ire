@@ -40,7 +40,7 @@ const Governance = () => {
           {/* Social Enterprise Model */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="bg-yellow-light p-12 rounded-3xl shadow-hover mb-12">
-              <Scale className="h-16 w-16 mb-6 text-foreground" />
+              <Scale aria-hidden="true" className="h-16 w-16 mb-6 text-foreground" />
               <h2 className="text-3xl font-bold mb-6 text-foreground">Social Enterprise Model</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">
                 Social Factory CLG is an Irish not-for-profit company limited by guarantee (CRO no. 796481). It is not yet a registered charity; charitable status is a future step.
@@ -123,7 +123,7 @@ const Governance = () => {
           {/* Community Governance */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
-              <Users className="h-16 w-16 mx-auto mb-6 text-accent" />
+              <Users aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Community Governance</h2>
               <p className="text-lg text-muted-foreground">
                 Our community will shape our direction through participatory decision-making
@@ -165,7 +165,7 @@ const Governance = () => {
           <div className="max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-card p-8 rounded-2xl shadow-soft">
-                <Heart className="h-12 w-12 mb-4 text-coral" />
+                <Heart aria-hidden="true" className="h-12 w-12 mb-4 text-coral" />
                 <h2 className="text-2xl font-bold mb-4 text-foreground">Our Commitments</h2>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start">
@@ -188,7 +188,7 @@ const Governance = () => {
               </div>
 
               <div className="bg-card p-8 rounded-2xl shadow-soft">
-                <FileText className="h-12 w-12 mb-4 text-cyan" />
+                <FileText aria-hidden="true" className="h-12 w-12 mb-4 text-cyan" />
                 <h2 className="text-2xl font-bold mb-4 text-foreground">Impact Reporting</h2>
                 <p className="text-muted-foreground mb-4">
                   We measure and report on our impact regularly, tracking:
