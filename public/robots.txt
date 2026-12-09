@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://social-factory-ire.lovable.app/sitemap.xml
+Sitemap: https://www.socialfactory.ie/sitemap.xml

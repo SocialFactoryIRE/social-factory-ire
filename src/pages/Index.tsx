@@ -102,21 +102,14 @@ const Index = () => {
               is the structural response: permanent, preventative, community-owned.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-              <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#eb4f07] hover:bg-[#d13d06] text-white border-transparent" asChild>
-                <Link to="/register">
-                  Join the Movement <ArrowRight className="ml-2 h-5 w-5" />
+              <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#c2410c] hover:bg-[#9a3412] text-white border-transparent" asChild>
+                <Link to="/join">
+                  Join <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#005493] hover:bg-[#004a82] text-white border-transparent" asChild>
-                <Link to="/about">Our Story</Link>
-              </Button>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mt-4 animate-fade-in">
-              <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#f1a600] hover:bg-[#d99a00] text-ink border-transparent" asChild>
-                <Link to="/neb-festival-questions">
-                  NEB Festival Questions <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
+              <Link to="/about" className="text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center justify-center">
+                Read our story
+              </Link>
             </div>
 
           </div>

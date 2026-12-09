@@ -1,5 +1,5 @@
 import Seo from "@/components/Seo";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -27,10 +27,14 @@ const Contact = () => {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
+  type Field = "name" | "email" | "subject" | "message";
+  const [errors, setErrors] = useState<Partial<Record<Field, string>>>({});
+  const fieldRefs = useRef<Partial<Record<Field, HTMLInputElement | HTMLTextAreaElement | null>>>({});
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setErrors({});
 
     try {
       // Validate form data
@@ -69,11 +73,15 @@ const Contact = () => {
       setFormData({ name: "", email: "", subject: "", message: "" });
     } catch (error) {
       if (error instanceof z.ZodError) {
-        toast({
-          title: "Validation Error",
-          description: error.errors[0].message,
-          variant: "destructive",
-        });
+        const fieldErrors: Partial<Record<Field, string>> = {};
+        for (const issue of error.errors) {
+          const f = issue.path[0] as Field;
+          if (f && !fieldErrors[f]) fieldErrors[f] = issue.message;
+        }
+        setErrors(fieldErrors);
+        const order: Field[] = ["name", "email", "subject", "message"];
+        const first = order.find((f) => fieldErrors[f]);
+        if (first) fieldRefs.current[first]?.focus();
       } else {
         toast({
           title: "Error",
@@ -87,10 +95,18 @@ const Contact = () => {
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const field = e.target.name as Field;
     setFormData({
       ...formData,
-      [e.target.name]: e.target.value,
+      [field]: e.target.value,
     });
+    if (errors[field]) {
+      setErrors((prev) => {
+        const next = { ...prev };
+        delete next[field];
+        return next;
+      });
+    }
   };
 
   return (
@@ -141,7 +157,13 @@ const Contact = () => {
                       placeholder="Your name"
                       required
                       className="p-5"
+                      ref={(el) => { fieldRefs.current.name = el; }}
+                      aria-invalid={errors.name ? true : undefined}
+                      aria-describedby={errors.name ? "name-error" : undefined}
                     />
+                    {errors.name && (
+                      <p id="name-error" className="text-sm text-destructive mt-1" role="alert">{errors.name}</p>
+                    )}
                   </div>
 
                   <div>
@@ -157,7 +179,13 @@ const Contact = () => {
                       placeholder="your.email@example.com"
                       required
                       className="p-5"
+                      ref={(el) => { fieldRefs.current.email = el; }}
+                      aria-invalid={errors.email ? true : undefined}
+                      aria-describedby={errors.email ? "email-error" : undefined}
                     />
+                    {errors.email && (
+                      <p id="email-error" className="text-sm text-destructive mt-1" role="alert">{errors.email}</p>
+                    )}
                   </div>
 
                   <div>
@@ -173,7 +201,13 @@ const Contact = () => {
                       placeholder="What's this about?"
                       required
                       className="p-5"
+                      ref={(el) => { fieldRefs.current.subject = el; }}
+                      aria-invalid={errors.subject ? true : undefined}
+                      aria-describedby={errors.subject ? "subject-error" : undefined}
                     />
+                    {errors.subject && (
+                      <p id="subject-error" className="text-sm text-destructive mt-1" role="alert">{errors.subject}</p>
+                    )}
                   </div>
 
                   <div>
@@ -189,13 +223,19 @@ const Contact = () => {
                       rows={5}
                       required
                       className="p-4"
+                      ref={(el) => { fieldRefs.current.message = el; }}
+                      aria-invalid={errors.message ? true : undefined}
+                      aria-describedby={errors.message ? "message-error" : undefined}
                     />
+                    {errors.message && (
+                      <p id="message-error" className="text-sm text-destructive mt-1" role="alert">{errors.message}</p>
+                    )}
                   </div>
 
                   <Button 
                     type="submit" 
                     size="lg" 
-                    className="w-full bg-gradient-hero hover:opacity-90 font-bold"
+                    className="w-full bg-ink text-cream hover:bg-ink/90 font-bold min-h-[48px]"
                     disabled={isSubmitting}
                   >
                     {isSubmitting ? "Sending..." : "Send Message"}

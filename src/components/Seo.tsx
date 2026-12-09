@@ -1,6 +1,6 @@
 import { Helmet } from "react-helmet-async";
 
-const SITE_URL = "https://social-factory-ire.lovable.app";
+const SITE_URL = "https://www.socialfactory.ie";
 
 interface SeoProps {
   title: string;
@@ -19,6 +19,9 @@ const Seo = ({ title, description, path }: SeoProps) => {
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content="website" />
+      <meta property="og:image" content="https://www.socialfactory.ie/og-image.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://www.socialfactory.ie/og-image.png" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
     </Helmet>
