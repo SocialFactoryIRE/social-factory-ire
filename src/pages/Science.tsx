@@ -32,13 +32,13 @@ const Science = () => {
             </p>
           </div>
 
-          {/* Ireland's Data, Healthy Ireland 2025 */}
+          {/* Ireland's Data, Healthy Ireland 2024 */}
           <div className="max-w-5xl mx-auto mb-20">
             <div className="text-center mb-12">
               <TrendingUp className="h-16 w-16 mx-auto mb-6 text-coral" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Ireland's Wellbeing Crisis</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Drawn from national Irish research — the EU Loneliness Survey (JRC), Healthy Ireland 2025, and the CSO Irish Health Survey 2025.
+                Drawn from national Irish research — the EU Loneliness Survey (JRC), Healthy Ireland 2024, and the CSO Irish Health Survey 2025.
               </p>
               <a
 
@@ -46,7 +46,7 @@ const Science = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-sm text-primary hover:underline mt-2" href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">
                 
-                Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2025 · CSO 2025 <ExternalLink className="h-3 w-3" />
+                Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2024 · CSO 2025 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
 
@@ -58,8 +58,7 @@ const Science = () => {
                     <h3 className="text-xl font-bold mb-2 text-foreground">Feel Lonely Most or All of the Time</h3>
                     <p className="text-ink-soft max-w-[70ch]">
                       One in five people in Ireland feel lonely most or all of the time — the highest rate in the EU,
-                      where the average is 13%. Loneliness rises further among young adults aged 18–24 and older adults
-                      living alone. (EU Loneliness Survey, JRC, 2022)
+                      where the average is 13%. (EU Loneliness Survey, JRC, 2022)
                     </p>
                   </div>
                 </div>
@@ -73,7 +72,7 @@ const Science = () => {
                     <p className="text-ink-soft max-w-[70ch]">
                       Only 41% of adults meet the National Physical Activity Guidelines — down from 46% in 2019 —
                       leaving most of the population at elevated risk of poor physical and mental health outcomes.
-                      (Healthy Ireland Survey 2025)
+                      (Healthy Ireland Survey 2024)
                     </p>
                   </div>
                 </div>
@@ -94,13 +93,11 @@ const Science = () => {
 
               <div className="bg-accent/10 p-8 rounded-2xl border-2 border-accent">
                 <div className="flex items-start gap-4">
-                  <div className="text-4xl font-extrabold text-ink shrink-0">18–24</div>
+                  <div className="text-4xl font-extrabold text-ink shrink-0">Up to 15</div>
                   <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Highest Risk Age Group</h3>
+                    <h3 className="text-xl font-bold mb-2 text-foreground">Cigarettes a Day</h3>
                     <p className="text-ink-soft max-w-[70ch]">
-                      Young adults report the highest loneliness and lowest wellbeing of any age group, challenging the
-                      assumption that loneliness is primarily an older person's problem. (EU Loneliness Survey 2022;
-                      CSO Irish Health Survey 2025)
+                      Loneliness carries a mortality risk comparable to smoking up to 15 cigarettes a day. (US Surgeon General, 2023)
                     </p>
                   </div>
                 </div>
@@ -189,7 +186,8 @@ const Science = () => {
               <BookOpen className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Planet Youth, Proven at Scale</h2>
               <p className="text-lg text-muted-foreground">
-                Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings
+                Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings. We use it as the closest regional reference, alongside national HBSC Ireland findings, and will add Cork data as it becomes available.
+
               </p>
               <a
                 href="https://west.planetyouth.ie"
@@ -293,22 +291,20 @@ const Science = () => {
                 <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-primary">
                   <h3 className="font-bold text-lg mb-2 text-foreground">Social Connection</h3>
                   <p className="text-sm text-muted-foreground">
-                    Validated scales tracking loneliness, belonging, and quality of peer relationships
-                    across all participant age groups.
+                    A validated connectedness scale tracking loneliness, belonging and peer relationships across every age group.
                   </p>
                 </div>
                 <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-secondary">
                   <h3 className="font-bold text-lg mb-2 text-foreground">Wellbeing Outcomes</h3>
                   <p className="text-sm text-muted-foreground">
-                    WHO-5 Wellbeing Index, WEMWBS, and domain-specific measures across mental, physical,
-                    and social health dimensions.
+                    SWEMWBS wellbeing scores (a 3-point change is our threshold) and ONS life satisfaction, alongside physical and mental health measures.
                   </p>
                 </div>
                 <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-accent">
                   <h3 className="font-bold text-lg mb-2 text-foreground">Community Participation</h3>
                   <p className="text-sm text-muted-foreground">
                     Engagement frequency, cross-domain activity, volunteer hours, and qualitative participant
-                    voice data gathered through the Lundy framework.
+                    voice data gathered through the Lundy framework. We'll also track GP and emergency department use where members consent.
                   </p>
                 </div>
               </div>

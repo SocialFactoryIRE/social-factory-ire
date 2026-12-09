@@ -253,7 +253,8 @@ const Contact = () => {
                       <div>
                         <h3 className="font-bold text-lg mb-1 text-foreground">Location</h3>
                         <p className="text-muted-foreground">
-                          Ireland
+                          Ireland. Cork aims to be our flagship city.
+
                         </p>
                       </div>
                     </div>
@@ -263,10 +264,10 @@ const Contact = () => {
                       <div>
                         <h3 className="font-bold text-lg mb-1 text-foreground">Email</h3>
                         <a 
-                          href="mailto:Jason@socialfactory.ie" 
+                          href="mailto:jason@socialfactory.ie" 
                           className="text-muted-foreground hover:text-foreground transition-colors underline"
                         >
-                          Jason@socialfactory.ie
+                          jason@socialfactory.ie
                         </a>
                       </div>
                     </div>

@@ -14,7 +14,7 @@ const Index = () => {
       title: "Connect",
       subtitle: "Social",
       description:
-        "Skate, climb, dance, create. This is where energy and friendship meet. The Social domain brings energy and togetherness through youth activities, action sports, art, and events.",
+        "Play, culture and events. This is where energy and friendship meet: youth pathways, art, performance and time across generations.",
       bg: "bg-yellow-light",
       accentColor: "text-yellow-deep",
       iconBg: "bg-yellow",
@@ -25,7 +25,7 @@ const Index = () => {
       title: "Create",
       subtitle: "Work",
       description:
-        "A co-working and maker environment supporting creativity, digital fabrication, and new ideas. A space to learn, collaborate, and grow small enterprises that strengthen the community.",
+        "Co-working, studios, a fab lab and enterprise support. Develop an idea here, test it in the Market, then trade from the building and beyond.",
       bg: "bg-teal-light",
       accentColor: "text-teal-deep",
       iconBg: "bg-teal",
@@ -36,7 +36,7 @@ const Index = () => {
       title: "Move",
       subtitle: "Health",
       description:
-        "From gyms to wellness studios, our Health domain promotes movement and mindfulness, with clinicians and coaches working side by side to make wellbeing accessible to everyone.",
+        "Action sports, gym and movement, with wellness studios and an indoor garden to unwind. The Health domain is designed to make prevention part of everyday life, with coaches and health practitioners working side by side.",
       bg: "bg-green-light",
       accentColor: "text-green-deep",
       iconBg: "bg-green",
@@ -47,7 +47,7 @@ const Index = () => {
       title: "Grow",
       subtitle: "Market",
       description:
-        "Local food, crafts, and weekend markets. The Market domain celebrates the culture of place and supports local entrepreneurship and circular economy principles.",
+        "Markets, food and drink (all alcohol-free), and rotating stalls. A low-barrier place to start trading and to celebrate the culture of the place.",
       bg: "bg-peach-light",
       accentColor: "text-peach-deep",
       iconBg: "bg-peach",
@@ -164,8 +164,8 @@ const Index = () => {
                 >
                   41%
                 </div>
-                <p className="text-sm text-cream/90 font-medium">of adults meet physical activity guidelines</p>
-                <p className="text-xs text-cream/60 mt-1">Healthy Ireland Survey 2025</p>
+                <p className="text-sm text-cream/90 font-medium">of adults meet the physical activity guidelines, down from 46% in 2019</p>
+                <p className="text-xs text-cream/60 mt-1">Healthy Ireland Survey 2024</p>
               </Link>
               <Link to="/science" className="block text-center group">
                 <div
@@ -267,7 +267,7 @@ const Index = () => {
                 {" "}
                 Pathways to Wellbeing National Mental Health Promotion Plan 2024–2030
               </strong>
-              , and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2025</strong>. Every design
+              , and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2024</strong>. Every design
               choice, from our social prescribing membership tier to our cross-domain programming, is evidence-led.
             </p>
             <div className="grid md:grid-cols-3 gap-6 mt-8">

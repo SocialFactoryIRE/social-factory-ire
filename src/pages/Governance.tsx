@@ -53,6 +53,9 @@ const Governance = () => {
               <Scale className="h-16 w-16 mb-6 text-foreground" />
               <h2 className="text-3xl font-bold mb-6 text-foreground">Social Enterprise Model</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">
+                Social Factory CLG is an Irish not-for-profit company limited by guarantee (CRO no. 796481). It is not yet a registered charity; charitable status is a future step.
+              </p>
+              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
                 Social Factory operates as a mission-locked social enterprise, designed to create long-term 
                 public benefit rather than private profit. All surpluses are reinvested directly into programmes, 
                 spaces, and partnerships that strengthen social connection, creativity, and mental wellbeing 
@@ -86,11 +89,7 @@ const Governance = () => {
                   </li>
                   <li className="flex items-start">
                     <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Program fees and workshop registrations</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Profit Share (Management Agreement)</span>
+                    <span>Programme fees and workshop bookings</span>
                   </li>
                   <li className="flex items-start">
                     <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
@@ -137,7 +136,7 @@ const Governance = () => {
               <Users className="h-16 w-16 mx-auto mb-6 text-accent" />
               <h2 className="text-4xl font-bold mb-4 text-foreground">Community Governance</h2>
               <p className="text-lg text-muted-foreground">
-                Our community shapes our direction through participatory decision-making
+                Our community will shape our direction through participatory decision-making
               </p>
             </div>
 
@@ -145,32 +144,28 @@ const Governance = () => {
               <div className="p-6 bg-sky/10 rounded-2xl border-2 border-sky">
                 <h3 className="text-xl font-bold mb-3 text-foreground">Advisory Council</h3>
                 <p className="text-muted-foreground">
-                  A diverse council of community members, youth representatives, experts, and stakeholders 
-                  provides guidance on strategic decisions, programming, and impact measurement.
+                  We will bring together a diverse council of community members, youth representatives, experts and stakeholders to guide strategy, programming and impact measurement.
                 </p>
               </div>
 
               <div className="p-6 bg-mint/10 rounded-2xl border-2 border-mint">
                 <h3 className="text-xl font-bold mb-3 text-foreground">Member Input</h3>
                 <p className="text-muted-foreground">
-                  Regular surveys, town halls, and feedback sessions ensure member voices directly influence 
-                  programs, policies, and space design.
+                  Regular surveys, town halls and feedback sessions will give members a direct say in programmes, policies and space design.
                 </p>
               </div>
 
               <div className="p-6 bg-peach/10 rounded-2xl border-2 border-coral">
                 <h3 className="text-xl font-bold mb-3 text-foreground">Transparent Operations</h3>
                 <p className="text-muted-foreground">
-                  Annual impact reports, financial transparency, and open communication channels keep our 
-                  community informed and involved in our journey.
+                  We will publish annual impact reports and open financial information, and keep our community involved in every step.
                 </p>
               </div>
 
               <div className="p-6 bg-accent/10 rounded-2xl border-2 border-accent">
                 <h3 className="text-xl font-bold mb-3 text-foreground">Youth Leadership</h3>
                 <p className="text-muted-foreground">
-                  Young people aren't just participants: they're leaders. Youth-led committees guide program 
-                  development and ensure Social Factory meets the real needs of our community.
+                  Young people won't just take part: they'll lead. Youth-led committees will guide programme development so Social Factory meets the real needs of the community.
                 </p>
               </div>
             </div>

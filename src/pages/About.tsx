@@ -31,9 +31,7 @@ const About = () => {
             <div className="bg-gradient-hero p-12 rounded-3xl shadow-hover mb-12">
               <h2 className="text-3xl font-bold mb-6 text-foreground">Our Story</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">
-                Social Factory was founded with one clear purpose: to tackle loneliness through design.
-                We're creating Europe's first integrated social hub where action sports, creative arts,
-                health, and entrepreneurship live side-by-side under one roof.
+                Social Factory was founded with one clear purpose: to tackle loneliness through design. We're developing Ireland's first Living Social Infrastructure model, where action sports, creative arts, health and enterprise live side by side under one roof.
               </p>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">
                 Guided by the principles of the New European Bauhaus and Ireland's own national mental health
@@ -59,11 +57,7 @@ const About = () => {
                 <Heart className="h-12 w-12 mb-4 text-primary" />
                 <h3 className="text-2xl font-bold mb-3">Why It Matters</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  The <strong>EU Loneliness Survey</strong> found 1 in 5 people in Ireland feel lonely most or all of
-                  the time — the highest rate in the EU — and it runs highest among young adults aged 18–24 and older
-                  people living alone. Loneliness affects physical and mental health as significantly as smoking
-                  15 cigarettes a day. These are not personal failings; they are structural problems
-                  that demand structural solutions.
+                  The <strong>EU Loneliness Survey</strong> found 1 in 5 people in Ireland feel lonely most or all of the time — the highest rate in the EU. The US Surgeon General (2023) found loneliness carries a mortality risk comparable to smoking up to 15 cigarettes a day. These are not personal failings; they are structural problems that demand structural solutions.
                 </p>
               </div>
               <div className="p-8 bg-card rounded-2xl shadow-soft border-2 border-secondary">
@@ -72,7 +66,7 @@ const About = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   We create spaces where connection happens naturally, through skateboarding, art workshops,
                   wellness programmes, and entrepreneurial collaboration. Structured around the
-                  <strong> Lundy Model of Participation</strong>, our community has real voice and real
+                  <strong> Lundy Model of Participation</strong>, our community will have a real voice and real
                   influence. No forced networking, just authentic, everyday belonging.
                 </p>
               </div>
@@ -134,7 +128,7 @@ const About = () => {
               <div className="p-6 bg-card rounded-2xl shadow-soft">
                 <h3 className="text-xl font-bold mb-2 text-foreground">Evidence-Based Action</h3>
                 <p className="text-muted-foreground">
-                  We ground our work in research, including the EU Loneliness Survey, the Healthy Ireland Survey 2025,
+                  We ground our work in research, including the EU Loneliness Survey, the Healthy Ireland Survey 2024,
                   HBSC Ireland, Pathways to Wellbeing 2024–2030, and the Planet Youth model. Our design choices are informed by data,
                   not intuition alone.
                 </p>
@@ -143,7 +137,7 @@ const About = () => {
                 <h3 className="text-xl font-bold mb-2 text-foreground">Playful Innovation</h3>
                 <p className="text-muted-foreground">
                   We believe serious impact comes from joyful, creative, and playful approaches.
-                  A skate park and a mental health clinic can, and should, share a building.
+                  Action sports and mental health support can, and should, share a building.
                 </p>
               </div>
               <div className="p-6 bg-card rounded-2xl shadow-soft">
@@ -239,7 +233,7 @@ const About = () => {
                 </div>
                 <div className="p-6 bg-mint/20">
                   <h4 className="text-lg font-bold mb-2 text-foreground">A self-sustaining enterprise</h4>
-                  <p className="text-muted-foreground">Revenue from memberships, co-working, wellness services, and market trading is reinvested in programmes, creating a financially independent, mission-locked CLG.</p>
+                  <p className="text-muted-foreground">Revenue from memberships, co-working, wellness services, and market trading is reinvested in programmes, creating a mission-locked CLG designed for grant-independent operation.</p>
                 </div>
               </div>
             </div>
@@ -275,7 +269,7 @@ const About = () => {
                 {
                   title: "Unsustainable social models",
                   challenge: "Community needs outpace traditional grant-dependent funding models.",
-                  response: "Revenue from memberships, co-working, wellness, and market trading funds the mission, a financially independent CLG."
+                  response: "Revenue from memberships, co-working, wellness, and market trading funds the mission, a CLG designed for grant-independent operation."
                 }
               ].map((item, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="border-2 border-border rounded-2xl overflow-hidden bg-card">

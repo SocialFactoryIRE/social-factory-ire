@@ -16,7 +16,7 @@ const Footer = () => {
               <span className="font-bold text-lg text-cream">Social Factory CLG - 796481</span>
             </div>
             <p className="text-sm text-cream/60">
-              Europe's first social factory tackling loneliness through community connection.
+              Ireland's first Living Social Infrastructure model.
             </p>
           </div>
 
@@ -75,11 +75,11 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-2 text-sm text-cream/60">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>Europe</span>
+                <span>Ireland</span>
               </li>
               <li className="flex items-start space-x-2 text-sm text-cream/60">
                 <Mail className="h-4 w-4 mt-0.5 flex-shrink-0" />
-                <span>Jason@socialfactory.ie</span>
+                <span>jason@socialfactory.ie</span>
               </li>
               <li className="flex items-start space-x-2 text-sm text-cream/60">
                 <Phone className="h-4 w-4 mt-0.5 flex-shrink-0" />
@@ -90,8 +90,8 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-cream/10 mt-8 pt-8 text-center">
-          <p className="text-sm text-cream/40">
-            © {new Date().getFullYear()} Social Factory. All rights reserved. Aligned with New European Bauhaus values.
+          <p className="text-sm text-cream/70">
+            © {new Date().getFullYear()} Social Factory CLG. A not-for-profit company limited by guarantee, CRO no. 796481.
           </p>
         </div>
       </div>

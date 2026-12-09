@@ -23,29 +23,29 @@ const Programming = () => {
     title: "Social",
     color: "bg-sky",
     iconColor: "bg-sky",
-    description: "Skate, climb, dance, create. This is where fun and friendship meet. The Social domain brings energy and togetherness through youth activities, action sports, art, and events.",
-    activities: ["Skatepark", "Bouldering / Climbing Hub", "Trampoline & Movement Centre", "Kids Activity Zone", "Events & Performance Centre", "Adaptable Community Spaces", "Mental Health & Wellness Integration"]
+    description: "Play, culture and events. This is where energy and friendship meet: youth pathways, art, performance and time across generations.",
+    activities: ["Events & Performance Space", "Kids Activity Zone", "Youth Programmes", "Intergenerational Activities", "Adaptable Community Spaces"]
   }, {
     icon: Briefcase,
     title: "Work",
     color: "bg-mint",
     iconColor: "bg-mint",
-    description: "A co-working and maker environment supporting creativity, digital fabrication, and new ideas. A space to learn, collaborate, and grow small enterprises that strengthen the community.",
-    activities: ["Shared Work Desks", "Digital Fabrication Lab", "Audio & Visual Studios", "Urban Library / Study Spaces", "Entrepreneurship Hub", "Adaptable Offices / Studios", "Mental Health Integration"]
+    description: "Co-working, studios, a fab lab and enterprise support. Develop an idea here, test it in the Market, then trade from the building and beyond.",
+    activities: ["Shared Work Desks", "Fab Lab", "Audio & Visual Studios", "Study Spaces", "Enterprise Support", "Adaptable Offices & Studios"]
   }, {
     icon: Heart,
     title: "Health",
     color: "bg-peach",
     iconColor: "bg-peach",
-    description: "From gyms to wellness studios, our Health domain promotes movement and mindfulness, with clinicians and coaches working side by side to make wellbeing accessible to everyone.",
-    activities: ["Clinically Trained Professionals", "Physical Health & Wellness Facilities (gym, yoga, recovery)", "Combative Sports (boxing, martial arts, resilience training)", "Adaptable Offices", "Adaptable Wellness Studios", "Organic Growth"]
+    description: "Action sports, gym and movement, with wellness studios and an indoor garden to unwind. The Health domain is designed to make prevention part of everyday life, with coaches and health practitioners working side by side.",
+    activities: ["Action Sports", "Gym & Movement (yoga, recovery)", "Indoor Garden", "Wellness & Therapy Studios", "Adaptable Studios"]
   }, {
     icon: ShoppingBag,
     title: "Market",
     color: "bg-accent",
     iconColor: "bg-accent",
-    description: "Local food, crafts, and weekend markets, the Market domain celebrates the culture of place and supports local entrepreneurship and circular economy principles.",
-    activities: ["Traditional Market", "Sunday Market", "Food & Beverage Hall", "Education & Demonstration Spaces (workshops, cooking, nutrition)", "Organic Growth"]
+    description: "Markets, food and drink (all alcohol-free), and rotating stalls. A low-barrier place to start trading and to celebrate the culture of the place.",
+    activities: ["Weekly & Weekend Markets", "Food & Drink Hall (alcohol-free)", "Rotating Stalls", "Workshops & Demonstrations (cooking, nutrition)"]
   }];
 
   return <div className="min-h-screen">
@@ -82,6 +82,7 @@ const Programming = () => {
             Our programmes are designed around four interconnected domains, <br className="hidden md:block" />
             each a pillar of social connection and community growth.
           </p>
+          <p className="text-sm text-ink-soft mt-4">These are the facilities we're designing for. The final mix will be shaped by the building and by our members.</p>
         </div>
 
         {/* Programs Grid */}
