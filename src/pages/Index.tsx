@@ -73,7 +73,7 @@ const Index = () => {
               Social Factory is Ireland's first Living Social Infrastructure model: one place to move, make, learn, work, trade and belong.
             </p>
             <p className="text-lg md:text-xl mb-10 text-ink-soft animate-fade-in max-w-[60ch] mx-auto font-light">
-              We're working to bring a heritage industrial building in Blackpool, Cork back into everyday use. Cork aims to be our flagship city.
+              We're working to bring a heritage industrial building back into everyday use. Cork aims to be our flagship city.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
               <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#c2410c] hover:bg-[#9a3412] text-white border-transparent" asChild>
@@ -190,7 +190,7 @@ const Index = () => {
                 ["Sept 2026", "Founder completed the ESIC Social Innovation Accelerator (Erasmus+)"],
                 ["Nov 2026", "Started Social Entrepreneurs Ireland's Ideas Academy"],
                 ["Dec 2026", "Partner, with Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe proposal"],
-                ["Next", "Securing a heritage industrial building in Blackpool, Cork. Opening date to be confirmed once the building is secured."],
+                ["Next", "Securing a heritage industrial building. Opening date to be confirmed once the building is secured."],
               ].map(([date, text]) => (
                 <li key={date + text} className="grid sm:grid-cols-[8rem_1fr] gap-1 sm:gap-6 pl-6">
                   <span className="font-semibold text-ink">{date}</span>

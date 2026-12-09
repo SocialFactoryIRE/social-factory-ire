@@ -17,7 +17,7 @@ const BackTheBuilding = () => (
   <div className="min-h-screen bg-cream">
     <Seo
       title="Back the Building — Social Factory"
-      description="Help bring a heritage industrial building in Blackpool, Cork back into everyday use as Ireland's first Living Social Infrastructure model."
+      description="Help bring a heritage industrial building back into everyday use as Ireland's first Living Social Infrastructure model."
       path="/back-the-building"
     />
     <Navbar />
@@ -27,7 +27,7 @@ const BackTheBuilding = () => (
         <p>
           Social Factory is Ireland's first Living Social Infrastructure model: a permanent, everyday place where people
           connect through action sports, creative arts, wellbeing and enterprise. Cork aims to be our flagship city, and
-          we're working to secure a heritage industrial building in Blackpool, Cork.
+          we're working to secure a heritage industrial building.
         </p>
 
         <Section title="Why it's needed">
@@ -57,7 +57,6 @@ const BackTheBuilding = () => (
 
         <Section title="Backing so far">
           <ul className="list-disc pl-6 space-y-2">
-            <li>The Blackpool Regeneration Group is backing the proposal.</li>
             <li>Partner, alongside Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe (New European Bauhaus) proposal.</li>
             <li>Partner in an Interreg NPA application.</li>
             <li>Awarded a LEO Feasibility Grant.</li>
