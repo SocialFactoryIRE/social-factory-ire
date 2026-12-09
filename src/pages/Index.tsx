@@ -186,7 +186,7 @@ const Index = () => {
             <ol className="border-l-2 border-ink/20 space-y-6">
               {[
                 ["Sept 2025", "Social Factory CLG registered (CRO no. 796481)"],
-                ["2026", "Presented the model at the New European Bauhaus Festival"],
+                ["June 2026", "Presented the model at the New European Bauhaus Festival"],
                 ["Sept 2026", "Founder completed the ESIC Social Innovation Accelerator (Erasmus+)"],
                 ["Nov 2026", "Started Social Entrepreneurs Ireland's Ideas Academy"],
                 ["Dec 2026", "Partner, with Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe proposal"],
