@@ -156,9 +156,7 @@ const TownHallContent = ({ user }: { user: SupaUser }) => {
         path="/town-hall"
       />
       <Navbar />
-      <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
-        <div className="geometric-shape shape-circle w-64 h-64 bg-sky/20 top-20 right-10 blur-3xl" />
-        <div className="geometric-shape w-40 h-40 bg-accent/30 top-1/3 left-20 rounded-3xl rotate-45" />
+      <div className="pt-24 pb-20  relative overflow-hidden">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 max-w-3xl">
           {/* Header */}

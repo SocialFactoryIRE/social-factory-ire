@@ -69,9 +69,7 @@ const CheckEmail = () => {
   };
 
   return (
-    <div className="min-h-screen pt-24 pb-20 grid-pattern relative overflow-hidden">
-      <div className="geometric-shape shape-circle w-64 h-64 bg-mint/20 top-20 right-10 blur-3xl" />
-      <div className="geometric-shape w-40 h-40 bg-accent/20 bottom-1/4 left-10 rounded-3xl rotate-12" />
+    <div className="min-h-screen pt-24 pb-20  relative overflow-hidden">
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-xl mx-auto bg-card p-8 md:p-12 rounded-3xl shadow-hover border-2 border-border text-center">

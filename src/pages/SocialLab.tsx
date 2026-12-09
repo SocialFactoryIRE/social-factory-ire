@@ -17,7 +17,6 @@ const SocialLabContent = () => {
       />
       <Navbar />
       <div className="pt-24 pb-20 relative overflow-hidden">
-        <div className="geometric-shape shape-circle w-64 h-64 bg-sky/20 top-20 right-10 blur-3xl" />
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-2xl relative z-10">
           <button
             onClick={() => navigate("/town-hall")}

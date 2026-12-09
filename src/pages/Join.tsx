@@ -94,11 +94,7 @@ const Join = () => {
       <Navbar />
       <main id="main">
 
-      <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
-        <div className="geometric-shape shape-circle w-64 h-64 bg-coral/20 top-20 right-10 blur-3xl"></div>
-        <div className="geometric-shape w-40 h-40 bg-mint/30 top-1/3 left-20 rounded-3xl rotate-45"></div>
-        <div className="geometric-shape shape-circle w-52 h-52 bg-sky/20 bottom-1/4 right-1/4 blur-2xl"></div>
-        <div className="geometric-shape w-36 h-36 bg-accent/30 bottom-32 left-10 rounded-2xl -rotate-12"></div>
+      <div className="pt-24 pb-20  relative overflow-hidden">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-2xl mx-auto">
@@ -115,7 +111,7 @@ const Join = () => {
             </div>
 
             {/* Membership context */}
-            <div className="bg-gradient-hero rounded-3xl p-8 mb-10 text-center">
+            <div className="bg-yellow-light rounded-3xl p-8 mb-10 text-center">
               <h2 className="text-2xl font-bold text-foreground mb-4">Become a Member</h2>
               <p className="text-foreground/80 leading-relaxed">
                 When we open, the base membership will give you access to the Social domain, with Work &amp; Health add-ons being reduced as a package. There are concession tier prices for those on low incomes or referred through social prescribing. No one locked out. No one left behind.

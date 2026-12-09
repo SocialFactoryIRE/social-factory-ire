@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, User, LogOut } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/social-factory-logo.jpeg";
+import logo from "@/assets/social-factory-logo.jpg";
 import { supabase } from "@/integrations/supabase/client";
 
 const NAV_DOT_COLORS: Record<string, string> = {
@@ -88,7 +88,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-            <img src={logo} alt="Social Factory" className="h-12 w-12 rounded-full object-cover" />
+            <img src={logo} alt="Social Factory" width={48} height={48} decoding="async" className="h-12 w-12 rounded-full object-cover" />
             <span className="hidden min-[360px]:inline text-lg text-ink" style={{ fontFamily: "'Zodiak', serif" }}>Social Factory</span>
           </Link>
 

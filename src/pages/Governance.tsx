@@ -8,18 +8,7 @@ const Governance = () => {
       <Navbar />
       <main id="main">
       
-      <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
-        {/* Background geometric elements */}
-        <div className="geometric-shape shape-circle w-68 h-68 bg-accent/20 -top-32 -right-32 blur-3xl"></div>
-        <div className="geometric-shape w-36 h-36 bg-coral/30 top-1/4 left-16 rounded-3xl rotate-45"></div>
-        <div className="geometric-shape shape-circle w-52 h-52 bg-mint/20 top-2/3 right-20 blur-2xl"></div>
-        <div className="geometric-shape w-40 h-40 bg-sky/30 bottom-1/4 left-1/3 rounded-2xl -rotate-12"></div>
-        <div className="geometric-shape shape-circle w-64 h-64 bg-peach/20 -bottom-32 -left-32 blur-3xl"></div>
-        <div className="geometric-shape shape-circle w-50 h-50 bg-peach/20 top-28 left-1/3 blur-2xl"></div>
-        <div className="geometric-shape shape-circle w-46 h-46 bg-accent/15 bottom-16 right-1/4 blur-xl"></div>
-        <div className="geometric-shape shape-circle w-54 h-54 bg-coral/20 top-1/3 right-12 blur-3xl"></div>
-        <div className="geometric-shape shape-circle w-42 h-42 bg-sky/22 bottom-1/2 left-20 blur-2xl"></div>
-        <div className="geometric-shape shape-circle w-48 h-48 bg-mint/18 top-1/2 right-1/3 blur-xl"></div>
+      <div className="pt-24 pb-20  relative overflow-hidden">
         
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Hero */}
@@ -34,7 +23,7 @@ const Governance = () => {
 
           {/* Mission Statement */}
           <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-gradient-hero p-12 rounded-3xl shadow-hover border-2 border-primary">
+            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover border-2 border-primary">
               <h2 className="text-3xl font-bold mb-6 text-foreground">Mission Statement</h2>
               <p className="text-lg text-foreground/90 leading-relaxed">
                 Social Factory empowers people to connect through action sports, creative arts, and
@@ -50,7 +39,7 @@ const Governance = () => {
 
           {/* Social Enterprise Model */}
           <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-gradient-hero p-12 rounded-3xl shadow-hover mb-12">
+            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover mb-12">
               <Scale className="h-16 w-16 mb-6 text-foreground" />
               <h2 className="text-3xl font-bold mb-6 text-foreground">Social Enterprise Model</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">

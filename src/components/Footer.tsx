@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone } from "lucide-react";
-import logo from "@/assets/social-factory-logo.jpeg";
+import logo from "@/assets/social-factory-logo.jpg";
 
 const Footer = () => {
   return (
@@ -11,7 +11,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="w-10 h-10 rounded-full overflow-hidden">
-                <img src={logo} alt="Social Factory Logo" className="w-full h-full object-cover" />
+                <img src={logo} alt="Social Factory Logo" width={48} height={48} decoding="async" className="w-full h-full object-cover" />
               </div>
               <span className="font-bold text-lg text-cream">Social Factory CLG - 796481</span>
             </div>

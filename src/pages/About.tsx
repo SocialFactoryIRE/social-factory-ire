@@ -12,7 +12,7 @@ const About = () => {
       <Navbar />
       <main id="main">
 
-      <div className="pt-24 pb-20 grid-pattern">
+      <div className="pt-24 pb-20 ">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
 
           {/* Hero */}
@@ -29,7 +29,7 @@ const About = () => {
 
           {/* Mission */}
           <div className="max-w-4xl mx-auto mb-20">
-            <div className="bg-gradient-hero p-12 rounded-3xl shadow-hover mb-12">
+            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover mb-12">
               <h2 className="text-3xl font-bold mb-6 text-foreground">Our Story</h2>
               <p className="text-lg text-foreground/90 leading-relaxed mb-6">
                 Social Factory was founded with one clear purpose: to tackle loneliness through design. We're developing Ireland's first Living Social Infrastructure model, where action sports, creative arts, health and enterprise live side by side under one roof.

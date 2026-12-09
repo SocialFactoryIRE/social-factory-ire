@@ -17,10 +17,10 @@ interface DomainCardProps {
 const DomainCard = ({ icon: Icon, title, subtitle, description, bg, accentColor, iconBg, link }: DomainCardProps) => {
   return (
     <Link to={link}>
-      <Card className={`p-8 h-full hover:shadow-hover transition-all duration-300 hover:-translate-y-2 ${bg} border-2 border-transparent cursor-pointer group`}>
+      <Card className={`p-8 h-full hover:shadow-hover transition-all duration-300 ${bg} border-2 border-transparent cursor-pointer group`}>
         {/* Icon + heading on the same row */}
         <div className="flex items-center gap-4 mb-4">
-          <div className={`w-16 h-16 shrink-0 rounded-[20px] ${iconBg} flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-all duration-300`}>
+          <div className={`w-16 h-16 shrink-0 rounded-[20px] ${iconBg} flex items-center justify-center transition-all duration-300`}>
             <Icon className="h-8 w-8 text-ink" />
           </div>
           <div className="min-w-0">

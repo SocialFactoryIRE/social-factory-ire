@@ -54,19 +54,6 @@ const Programming = () => {
     <main id="main">
 
     <div className="pt-24 pb-20 relative overflow-hidden">
-      {/* Soft radial gradient blobs */}
-      <div className="hero-blob" style={{
-        width: 500, height: 500, top: "-5%", left: "-5%",
-        background: "radial-gradient(circle, rgba(255,205,26,0.25) 0%, transparent 70%)",
-      }} />
-      <div className="hero-blob" style={{
-        width: 400, height: 400, top: "0%", right: "-3%",
-        background: "radial-gradient(circle, rgba(26,159,212,0.18) 0%, transparent 70%)",
-      }} />
-      <div className="hero-blob" style={{
-        width: 350, height: 350, bottom: "5%", left: "35%",
-        background: "radial-gradient(circle, rgba(249,187,134,0.18) 0%, transparent 70%)",
-      }} />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* Hero */}
@@ -92,7 +79,7 @@ const Programming = () => {
                 <div className="grid md:grid-cols-2 gap-12 items-center">
                   <div className={`space-y-6 ${index % 2 === 1 ? "md:order-2" : ""} animate-fade-in`}>
                     <div
-                      className="w-24 h-24 flex items-center justify-center group-hover:scale-105 transition-all duration-500"
+                      className="w-24 h-24 flex items-center justify-center"
                       style={{ background: iconBg, borderRadius: 16 }}
                     >
                       <program.icon className="h-12 w-12 text-foreground" />
@@ -106,7 +93,7 @@ const Programming = () => {
                   </div>
                   <div className={`${index % 2 === 1 ? "md:order-1" : ""} animate-fade-in`} style={{ animationDelay: '0.2s' }}>
                     <div
-                      className="p-10 transition-all duration-300 hover:-translate-y-1.5"
+                      className="p-10"
                       style={{
                         background: cardStyle.bg,
                         borderRadius: 20,

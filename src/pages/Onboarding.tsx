@@ -437,9 +437,7 @@ const OnboardingWizard = ({ user }: { user: User }) => {
   return (
     <div className="min-h-screen">
       <Navbar />
-      <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
-        <div className="geometric-shape shape-circle w-64 h-64 bg-mint/20 top-20 left-10 blur-3xl" />
-        <div className="geometric-shape w-40 h-40 bg-coral/20 top-1/3 right-20 rounded-3xl rotate-45 blur-2xl" />
+      <div className="pt-24 pb-20  relative overflow-hidden">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-xl mx-auto">

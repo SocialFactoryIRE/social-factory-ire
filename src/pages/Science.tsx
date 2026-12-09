@@ -12,12 +12,7 @@ const Science = () => {
       <Navbar />
       <main id="main">
 
-      <div className="pt-24 pb-20 grid-pattern relative overflow-hidden">
-        <div className="geometric-shape shape-circle w-72 h-72 bg-mint/20 -top-36 -left-36 blur-3xl"></div>
-        <div className="geometric-shape w-36 h-36 bg-sky/30 top-32 right-20 rounded-3xl rotate-12"></div>
-        <div className="geometric-shape shape-circle w-48 h-48 bg-coral/20 top-2/3 left-10 blur-2xl"></div>
-        <div className="geometric-shape w-32 h-32 bg-accent/30 bottom-40 right-1/4 rounded-2xl -rotate-12"></div>
-        <div className="geometric-shape shape-circle w-56 h-56 bg-peach/20 bottom-10 left-1/3 blur-3xl"></div>
+      <div className="pt-24 pb-20  relative overflow-hidden">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
@@ -285,7 +280,7 @@ const Science = () => {
 
           {/* Impact Measurement */}
           <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-gradient-hero p-12 rounded-3xl shadow-hover">
+            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover">
               <Users className="h-16 w-16 mb-6 text-foreground" />
               <h2 className="text-3xl font-bold mb-6 text-foreground">How We Measure Impact</h2>
               <div className="grid md:grid-cols-3 gap-6">

@@ -63,32 +63,6 @@ const Index = () => {
 
       {/* Hero Section */}
       <section className="pt-32 pb-20 bg-warm-white relative overflow-hidden">
-        {/* Soft radial gradient blobs */}
-        <div
-          className="hero-blob"
-          style={{
-            width: "60vw",
-            height: "60vw",
-            maxWidth: 700,
-            maxHeight: 700,
-            top: "-15%",
-            left: "-10%",
-            background:
-              "radial-gradient(circle, rgba(255,205,26,0.35) 0%, rgba(249,187,134,0.18) 60%, transparent 100%)",
-          }}
-        />
-        <div
-          className="hero-blob"
-          style={{
-            width: "55vw",
-            height: "55vw",
-            maxWidth: 650,
-            maxHeight: 650,
-            bottom: "-20%",
-            right: "-8%",
-            background: "radial-gradient(circle, rgba(93,205,249,0.22) 0%, rgba(0,179,137,0.16) 60%, transparent 100%)",
-          }}
-        />
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -115,27 +89,10 @@ const Index = () => {
           </div>
         </div>
 
-        <div className="curve-divider bottom-0">
-          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
-            <path d="M0,0 C300,100 900,100 1200,0 L1200,120 L0,120 Z" className="fill-cream"></path>
-          </svg>
-        </div>
       </section>
 
       {/* The Problem We're Solving */}
       <section className="py-20 bg-ink relative overflow-hidden">
-        <div
-          className="hero-blob"
-          style={{
-            width: "40vw",
-            height: "40vw",
-            maxWidth: 500,
-            maxHeight: 500,
-            top: "-10%",
-            right: "-5%",
-            background: "radial-gradient(circle, rgba(0,179,137,0.15) 0%, transparent 70%)",
-          }}
-        />
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -182,7 +139,7 @@ const Index = () => {
             <Button
               asChild
               size="lg"
-              className="font-semibold bg-cream text-ink border-2 border-cream hover:bg-cream/90 hover:scale-105 transition-all duration-300 text-lg rounded-full"
+              className="font-semibold bg-cream text-ink border-2 border-cream hover:bg-cream/90  transition-all duration-300 text-lg rounded-full"
             >
               <Link to="/science">
                 See the Evidence <ArrowRight className="ml-2 h-5 w-5" />
@@ -191,27 +148,10 @@ const Index = () => {
           </div>
         </div>
 
-        <div className="curve-divider bottom-0">
-          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
-            <path d="M0,60 Q300,0 600,60 T1200,60 L1200,120 L0,120 Z" className="fill-cream"></path>
-          </svg>
-        </div>
       </section>
 
       {/* Four Domains */}
-      <section className="py-20 bg-cream relative overflow-hidden grid-pattern">
-        <div
-          className="hero-blob"
-          style={{
-            width: "35vw",
-            height: "35vw",
-            maxWidth: 400,
-            maxHeight: 400,
-            top: "5%",
-            left: "-5%",
-            background: "radial-gradient(circle, rgba(255,205,26,0.18) 0%, transparent 70%)",
-          }}
-        />
+      <section className="py-20 bg-cream relative overflow-hidden ">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-12">
@@ -236,11 +176,6 @@ const Index = () => {
           </div>
         </div>
 
-        <div className="curve-divider bottom-0">
-          <svg aria-hidden="true" viewBox="0 0 1200 120" preserveAspectRatio="none" className="h-16 md:h-24">
-            <path d="M0,0 C400,120 800,120 1200,0 L1200,120 L0,120 Z" className="fill-warm-white"></path>
-          </svg>
-        </div>
       </section>
 
       {/* Where we are now */}
@@ -272,18 +207,6 @@ const Index = () => {
 
       {/* Policy Alignment */}
       <section className="py-20 bg-warm-white relative overflow-hidden">
-        <div
-          className="hero-blob"
-          style={{
-            width: "45vw",
-            height: "45vw",
-            maxWidth: 550,
-            maxHeight: 550,
-            top: "-10%",
-            left: "-10%",
-            background: "radial-gradient(circle, rgba(0,179,137,0.12) 0%, transparent 70%)",
-          }}
-        />
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -295,7 +218,7 @@ const Index = () => {
               from our social prescribing membership tier (where GPs can refer people to community activity) to how the four domains connect, is evidence-led.
             </p>
             <div className="grid md:grid-cols-3 gap-6 mt-8">
-              <div className="p-8 rounded-[20px] bg-teal-light border-2 border-teal-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
+              <div className="p-8 rounded-[20px] bg-teal-light border-2 border-teal-deep/30">
                 <div className="text-3xl font-bold text-teal-deep mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
                   Planet Youth
                 </div>
@@ -303,7 +226,7 @@ const Index = () => {
                   Iceland's youth prevention model, in use since 1998
                 </p>
               </div>
-              <div className="p-8 rounded-[20px] bg-green-light border-2 border-green-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
+              <div className="p-8 rounded-[20px] bg-green-light border-2 border-green-deep/30">
                 <div className="text-3xl font-bold text-green-deep mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
                   Pathways to Wellbeing
                 </div>
@@ -311,7 +234,7 @@ const Index = () => {
                   Ireland's National Mental Health Promotion Plan 2024–2030
                 </p>
               </div>
-              <div className="p-8 rounded-[20px] bg-yellow-light border-2 border-yellow-deep/30 transform hover:scale-105 transition-all duration-300 layer-3d">
+              <div className="p-8 rounded-[20px] bg-yellow-light border-2 border-yellow-deep/30">
                 <div className="text-3xl font-bold text-[#7a4f00] mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
                   New European Bauhaus
                 </div>
