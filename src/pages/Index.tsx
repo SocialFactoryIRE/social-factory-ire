@@ -1,264 +1,89 @@
-import Seo from "@/components/Seo";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import DomainCard from "@/components/DomainCard";
-import NewsletterSignup from "@/components/NewsletterSignup";
-import { Button } from "@/components/ui/button";
-import { Palette, Briefcase, Heart, ShoppingBag, ArrowRight } from "lucide-react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import SitePage from "@/components/SitePage";
+import HomeQuestion from "@/components/HomeQuestion";
+import BriefingForm from "@/components/BriefingForm";
 
 const Index = () => {
-  const domains = [
-    {
-      icon: Palette,
-      title: "Social",
-      subtitle: "Gather",
-      description:
-        "Play, culture and events. This is where energy and friendship meet: youth pathways, art, performance and time across generations.",
-      bg: "bg-yellow-light",
-      accentColor: "text-[#7a4f00]",
-      iconBg: "bg-yellow",
-      link: "/programming#social",
-    },
-    {
-      icon: Briefcase,
-      title: "Work",
-      subtitle: "Collaborate",
-      description:
-        "Co-working, studios, a fab lab and enterprise support. Develop an idea here, test it in the Market, then trade from the building and beyond.",
-      bg: "bg-teal-light",
-      accentColor: "text-teal-deep",
-      iconBg: "bg-teal",
-      link: "/programming#work",
-    },
-    {
-      icon: Heart,
-      title: "Health",
-      subtitle: "Get active & unwind",
-      description:
-        "Action sports, gym and movement, with wellness studios and an indoor garden to unwind. The Health domain is designed to make prevention part of everyday life, with coaches and health practitioners working side by side.",
-      bg: "bg-green-light",
-      accentColor: "text-green-deep",
-      iconBg: "bg-green",
-      link: "/programming#health",
-    },
-    {
-      icon: ShoppingBag,
-      title: "Market",
-      subtitle: "Trade",
-      description:
-        "Markets, food and drink (all alcohol-free), and rotating stalls. A low-barrier place to start trading and to celebrate the culture of the place.",
-      bg: "bg-peach-light",
-      accentColor: "text-[#9a3d12]",
-      iconBg: "bg-peach",
-      link: "/programming#market",
-    },
-  ];
+  const [answer, setAnswer] = useState("");
 
   return (
-    <div className="min-h-screen">
-      <Seo title="Social Factory — A Community Hub for Connection" description="Social Factory is Ireland's first Living Social Infrastructure model: a place to connect through action sports, creative arts, wellness and local enterprise." path="/" />
-      <Navbar />
-      <main id="main">
-
-      {/* Hero Section */}
-      <section className="pt-32 pb-20 bg-warm-white relative overflow-hidden">
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-foreground animate-fade-in text-5xl md:text-6xl">
-              Connection needs a place to happen.
-            </h1>
-            <p className="text-xl md:text-2xl mt-8 mb-4 text-ink-soft animate-fade-in font-medium max-w-[60ch] mx-auto">
-              Social Factory is Ireland's first Living Social Infrastructure model: one place to move, make, learn, work, trade and belong.
-            </p>
-            <p className="text-lg md:text-xl mb-10 text-ink-soft animate-fade-in max-w-[60ch] mx-auto font-light">
-              We're working to bring a heritage industrial building back into everyday use. Cork aims to be our flagship city.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-              <Button size="lg" variant="default" className="text-lg px-8 py-6 bg-[#c2410c] hover:bg-[#9a3412] text-white border-transparent" asChild>
-                <Link to="/join">
-                  Join <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
-              <Link to="/back-the-building" className="text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center justify-center">
-                Back the building
-              </Link>
-            </div>
-
+    <SitePage home title="Social Factory" description="Social Factory is Ireland’s first Living Social Infrastructure model. We’re developing our flagship in Ireland." path="/">
+      <HomeQuestion onAnswer={setAnswer} />
+      <section className="why" id="why">
+        <div className="in">
+          <h2>What happens when there’s nowhere to go?</h2>
+          <div className="five" role="img" aria-label="Five dots. Four sit close together and one is on its own."><i></i><i></i><i></i><i></i><i></i></div>
+          <p className="big">1 in 5 people in Ireland feel lonely most or all of the time.</p>
+          <div className="facts">
+            <p>That’s the highest rate in the EU, where the average is 13%. <cite>EU Loneliness Survey (JRC), 2022</cite></p>
+            <p>36% of children show low mood or are at risk of depression. <cite>HBSC Ireland, 2022</cite></p>
+            <p>Only 41% of adults meet the physical activity guidelines, down from 46% in 2019. <cite>Healthy Ireland Survey, 2024</cite></p>
           </div>
+          <p className="turn">Loneliness isn’t just a health issue anymore. It’s becoming an infrastructure issue.</p>
         </div>
-
       </section>
 
-      {/* The Problem We're Solving */}
-      <section className="py-20 bg-ink relative overflow-hidden">
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-cream mb-6">Loneliness isn't a personal failing.</h2>
-            <p className="text-lg text-cream/90 leading-relaxed mb-10 max-w-[60ch] mx-auto font-light">
-              Europe's own research tells us that loneliness, poor mental health, and disconnection are not personal
-              failings. They are structural problems that need structural solutions. Social Factory is that solution: a
-              permanent, preventative place where people of all ages can belong, participate and thrive.
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-12 py-4">
-              <div className="block text-center group">
-                <div
-                  className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
-                  style={{ fontFamily: "'Zodiak', serif" }}
-                >
-                  1 in 5
-                </div>
-                <p className="text-sm text-cream/90 font-medium">feel lonely most or all of the time — highest in the EU</p>
-                <p className="text-xs text-cream/60 mt-1">EU Loneliness Survey (JRC), 2022</p>
-              </div>
-              <div className="block text-center group">
-                <div
-                  className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
-                  style={{ fontFamily: "'Zodiak', serif" }}
-                >
-                  41%
-                </div>
-                <p className="text-sm text-cream/90 font-medium">of adults meet the physical activity guidelines, down from 46% in 2019</p>
-                <p className="text-xs text-cream/60 mt-1">Healthy Ireland Survey 2024</p>
-              </div>
-              <div className="block text-center group">
-                <div
-                  className="text-6xl md:text-7xl font-bold text-cream mb-3 transition-opacity group-hover:opacity-80"
-                  style={{ fontFamily: "'Zodiak', serif" }}
-                >
-                  36%
-                </div>
-                <p className="text-sm text-cream/90 font-medium">of children show low mood or risk of depression on a standard wellbeing score (WHO-5)</p>
-                <p className="text-xs text-cream/60 mt-1">HBSC Ireland 2022</p>
-              </div>
-            </div>
-
-            <Button
-              asChild
-              size="lg"
-              className="font-semibold bg-cream text-ink border-2 border-cream hover:bg-cream/90  transition-all duration-300 text-lg rounded-full"
-            >
-              <Link to="/science">
-                See the Evidence <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
+      <section className="what" id="what">
+        <div className="in">
+          <div>
+            <h2>So what are you building?</h2>
+            <p className="lead">A place. Not another programme.</p>
+            <p>Social Factory is Ireland’s first Living Social Infrastructure model: one place, for every age, where meeting people is part of an ordinary day and not an event you have to sign up for.</p>
+            <p>Four parts of life share it. How they work together is in the briefing.</p>
           </div>
+          <ul className="venn">
+            <li className="art" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><clipPath id="cs"><circle cx="28.5" cy="28.5" r="28.5"/></clipPath><clipPath id="cm"><circle cx="71.5" cy="71.5" r="28.5"/></clipPath></defs><circle className="c1" cx="28.5" cy="28.5" r="28.5"/><circle className="c2" cx="71.5" cy="28.5" r="28.5"/><circle className="c3" cx="28.5" cy="71.5" r="28.5"/><circle className="c4" cx="71.5" cy="71.5" r="28.5"/><g className="meet"><circle cx="71.5" cy="28.5" r="28.5" clipPath="url(#cs)"/><circle cx="28.5" cy="71.5" r="28.5" clipPath="url(#cs)"/><circle cx="71.5" cy="28.5" r="28.5" clipPath="url(#cm)"/><circle cx="28.5" cy="71.5" r="28.5" clipPath="url(#cm)"/></g></svg></li>
+            <li className="s"><b>Social</b><span>Play, culture and time together.</span></li>
+            <li className="w"><b>Work</b><span>Room to start something.</span></li>
+            <li className="h"><b>Health</b><span>Staying well, day to day.</span></li>
+            <li className="m"><b>Market</b><span>A first place to trade.</span></li>
+            <li className="you"><b>You</b></li>
+          </ul>
         </div>
-
       </section>
 
-      {/* Four Domains */}
-      <section className="py-20 bg-cream relative overflow-hidden ">
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center mb-12">
-            <h2 className="text-foreground">Four Domains of Connection</h2>
-            <p className="text-xl text-ink-soft max-w-[60ch] mx-auto font-light">
-              Our programmes are built around four interconnected pillars, each a pathway to belonging.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
-            {domains.map((domain, index) => (
-              <div key={index} className="animate-fade-in" style={{ animationDelay: `${index * 100}ms` }}>
-                <DomainCard {...domain} />
-              </div>
-            ))}
-          </div>
-          <div className="text-center mt-12">
-            <Button asChild size="lg" className="font-semibold">
-              <Link to="/programming">
-                Explore Our Programmes <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-          </div>
+      <section className="progress" id="progress">
+        <div className="in">
+          <h2>How far have you got?</h2>
+          <ol>
+            <li><i></i><div><b>September 2025</b><p>Social Factory CLG was registered.</p></div></li>
+            <li><i></i><div><b>May 2026</b><p>We were awarded a LEO Feasibility Grant.</p></div></li>
+            <li><i></i><div><b>June 2026</b><p>We presented the model at the New European Bauhaus Festival.</p></div></li>
+            <li><i></i><div><b>September 2026</b><p>Jason completed the ESIC Social Innovation Accelerator (Erasmus+).</p></div></li>
+            <li><i></i><div><b>November 2026</b><p>We started Social Entrepreneurs Ireland’s Ideas Academy.</p></div></li>
+            <li><i></i><div><b>December 2026</b><p>REGEN-AGE FARMS, a Horizon Europe proposal with 25 partners, was submitted. We’re one of them, and we’re waiting to hear.</p></div></li>
+            <li className="next"><i></i><div><b>Next: the building</b><p>We’re working to secure it now. The opening date comes after that.</p></div></li>
+          </ol>
         </div>
-
       </section>
 
-      {/* Where we are now */}
-      <section className="py-20 bg-warm-white">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-foreground mb-8">Where we are now</h2>
-            <ol className="border-l-2 border-ink/20 space-y-6">
-              {[
-                ["Sept 2025", "Social Factory CLG registered (CRO no. 796481)"],
-                ["June 2026", "Presented the model at the New European Bauhaus Festival"],
-                ["Sept 2026", "Founder completed the ESIC Social Innovation Accelerator (Erasmus+)"],
-                ["Nov 2026", "Started Social Entrepreneurs Ireland's Ideas Academy"],
-                ["Dec 2026", "Partner, with Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe proposal"],
-                ["Next", "Securing a heritage industrial building. Opening date to be confirmed once the building is secured."],
-              ].map(([date, text]) => (
-                <li key={date + text} className="grid sm:grid-cols-[8rem_1fr] gap-1 sm:gap-6 pl-6">
-                  <span className="font-semibold text-ink">{date}</span>
-                  <span className="text-ink-soft">{text}</span>
-                </li>
-              ))}
-            </ol>
-            <Link to="/back-the-building" className="mt-8 text-ink underline underline-offset-4 font-medium min-h-[44px] inline-flex items-center">
-              Back the building →
-            </Link>
+      <section className="person" id="who">
+        <div className="in">
+          <img src="/site/jason-ball.webp" alt="Jason O’Donovan holding a colourful expanding ball" width={800} height={716} loading="lazy" />
+          <div>
+            <h2>Who’s asking?</h2>
+            <p className="lead">I’m Jason O’Donovan, founder of Social Factory.</p>
+            <p>I studied architecture at UCC. My research asked if unused buildings, and cultural and educational programmes, could respond to the social problems growing among teenagers.</p>
+            <p>Then I spent 13+ years running hospitality venues in Ireland, Canada, the US and New Zealand.</p>
+            <p>Social Factory is where the two meet.</p>
           </div>
         </div>
       </section>
 
-      {/* Policy Alignment */}
-      <section className="py-20 bg-warm-white relative overflow-hidden">
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-foreground mb-6">Grounded in Science. Aligned with Policy.</h2>
-            <p className="text-lg text-ink-soft mb-10 max-w-[60ch] mx-auto font-light">
-              Social Factory is built on Planet Youth, Iceland's prevention model that gives young people structured, positive things to do. It is aligned with Ireland's{" "}
-              <strong className="text-foreground font-semibold">Pathways to Wellbeing National Mental Health Promotion Plan 2024–2030</strong>{" "}
-              and informed by the <strong className="text-foreground font-semibold">Healthy Ireland Survey 2024</strong>. Every design choice,
-              from our social prescribing membership tier (where GPs can refer people to community activity) to how the four domains connect, is evidence-led.
-            </p>
-            <div className="grid md:grid-cols-3 gap-6 mt-8">
-              <div className="p-8 rounded-[20px] bg-teal-light border-2 border-teal-deep/30">
-                <div className="text-3xl font-bold text-teal-deep mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
-                  Planet Youth
-                </div>
-                <p className="text-sm text-ink-soft font-medium">
-                  Iceland's youth prevention model, in use since 1998
-                </p>
-              </div>
-              <div className="p-8 rounded-[20px] bg-green-light border-2 border-green-deep/30">
-                <div className="text-3xl font-bold text-green-deep mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
-                  Pathways to Wellbeing
-                </div>
-                <p className="text-sm text-ink-soft font-medium">
-                  Ireland's National Mental Health Promotion Plan 2024–2030
-                </p>
-              </div>
-              <div className="p-8 rounded-[20px] bg-yellow-light border-2 border-yellow-deep/30">
-                <div className="text-3xl font-bold text-[#7a4f00] mb-2" style={{ fontFamily: "'Zodiak', serif" }}>
-                  New European Bauhaus
-                </div>
-                <p className="text-sm text-ink-soft font-medium">
-                  The EU movement for places that are sustainable, inclusive and beautiful
-                </p>
-              </div>
-            </div>
-            <Button asChild size="lg" className="mt-10 font-semibold">
-              <Link to="/science">
-                Explore Our Research <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+      <section className="honest" id="honest">
+        <div className="in">
+          <h2>What keeps us honest?</h2>
+          <div className="cols">
+            <p><b>We’re a not-for-profit.</b> Social Factory CLG is a company limited by guarantee, CRO no. 796481. Charitable status is a future step. <Link to="/governance">How we’re run</Link></p>
+            <p><b>We start from evidence.</b> The thinking is grounded in Planet Youth, the prevention model Iceland has used since 1998. <Link to="/science">See the evidence</Link></p>
+            <p><b>We won’t overclaim.</b> We’ll track wellbeing with recognised scales. We’ll only publish a social return figure if someone independent has checked it.</p>
           </div>
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <NewsletterSignup />
-
-      </main>
-
-      <Footer />
-    </div>
+      <BriefingForm answer={answer} />
+    </SitePage>
   );
 };
 

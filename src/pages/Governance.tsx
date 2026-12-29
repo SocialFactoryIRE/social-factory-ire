@@ -1,225 +1,41 @@
-import Seo from "@/components/Seo";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import { Scale, Users, Heart, FileText } from "lucide-react";
-const Governance = () => {
-  return <div className="min-h-screen">
-      <Seo title="Governance — Social Factory" description="How Social Factory is governed: a mission-locked social enterprise with member democracy and NEB Compass principles." path="/governance" />
-      <Navbar />
-      <main id="main">
-      
-      <div className="pt-24 pb-20  relative overflow-hidden">
-        
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Hero */}
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground">
-              Governance & Social Purpose
-            </h1>
-            <p className="text-xl text-muted-foreground">
-              Operating as a social enterprise with transparent, sustainable, and community-accountable practices
-            </p>
-          </div>
+import SitePage from "@/components/SitePage";
+import { Link } from "react-router-dom";
 
-          {/* Mission Statement */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover border-2 border-primary">
-              <h2 className="text-3xl font-bold mb-6 text-foreground">Mission Statement</h2>
-              <p className="text-lg text-foreground/90 leading-relaxed">
-                Social Factory empowers people to connect through action sports, creative arts, and
-                entrepreneurship, offering an accessible and educational environment free from
-                everyday financial barriers. We are committed to sustainable development by
-                promoting youth entrepreneurship, equipping young people with employability skills, and
-                providing a safe space to test business ideas. At the heart of our mission is a
-                commitment to wellbeing, ensuring it is supported and prioritised in every aspect of
-                what we do.
-              </p>
-            </div>
-          </div>
-
-          {/* Social Enterprise Model */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover mb-12">
-              <Scale aria-hidden="true" className="h-16 w-16 mb-6 text-foreground" />
-              <h2 className="text-3xl font-bold mb-6 text-foreground">Social Enterprise Model</h2>
-              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
-                Social Factory CLG is an Irish not-for-profit company limited by guarantee (CRO no. 796481). It is not yet a registered charity; charitable status is a future step.
-              </p>
-              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
-                Social Factory operates as a mission-locked social enterprise, designed to create long-term 
-                public benefit rather than private profit. All surpluses are reinvested directly into programmes, 
-                spaces, and partnerships that strengthen social connection, creativity, and mental wellbeing 
-                in the communities we serve.
-              </p>
-              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
-                Our model is built to be financially sustainable, transparent, and accountable. Income generated 
-                through memberships, workspace, events, and on-site activity supports low-barrier access, 
-                inclusive programming, and preventative wellbeing initiatives, ensuring that commercial 
-                activity always serves a social purpose.
-              </p>
-              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
-                Governance is structured in line with social enterprise best practice and guided by the 
-                New European Bauhaus Compass, prioritising sustainability, inclusion, and quality of everyday 
-                life. This framework ensures decisions are made in the long-term interests of people and place: 
-                protecting accessibility, community participation, and social impact above profit extraction.
-              </p>
-              <p className="text-lg text-foreground/90 leading-relaxed font-medium italic">
-                Social Factory is not just a building or a service. It is a living social system, owned by 
-                its mission and accountable to the community it exists for.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="p-8 bg-card rounded-2xl shadow-soft border-2 border-primary">
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Revenue Streams</h3>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Affordable Membership fees</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Programme fees and workshop bookings</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Partnership commissions</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-primary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Grants and philanthropic support</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="p-8 bg-card rounded-2xl shadow-soft border-2 border-secondary">
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Impact Priorities</h3>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-secondary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Reducing loneliness and social isolation</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-secondary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Improving mental health and wellbeing</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-secondary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Fostering entrepreneurship and employment</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-secondary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Building community cohesion</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-secondary mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Environmental sustainability</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Community Governance */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="text-center mb-12">
-              <Users aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-accent" />
-              <h2 className="text-4xl font-bold mb-4 text-foreground">Community Governance</h2>
-              <p className="text-lg text-muted-foreground">
-                Our community will shape our direction through participatory decision-making
-              </p>
-            </div>
-
-            <div className="space-y-6">
-              <div className="p-6 bg-sky/10 rounded-2xl border-2 border-sky">
-                <h3 className="text-xl font-bold mb-3 text-foreground">Advisory Council</h3>
-                <p className="text-muted-foreground">
-                  We will bring together a diverse council of community members, youth representatives, experts and stakeholders to guide strategy, programming and impact measurement.
-                </p>
-              </div>
-
-              <div className="p-6 bg-mint/10 rounded-2xl border-2 border-mint">
-                <h3 className="text-xl font-bold mb-3 text-foreground">Member Input</h3>
-                <p className="text-muted-foreground">
-                  Regular surveys, town halls and feedback sessions will give members a direct say in programmes, policies and space design.
-                </p>
-              </div>
-
-              <div className="p-6 bg-peach/10 rounded-2xl border-2 border-coral">
-                <h3 className="text-xl font-bold mb-3 text-foreground">Transparent Operations</h3>
-                <p className="text-muted-foreground">
-                  We will publish annual impact reports and open financial information, and keep our community involved in every step.
-                </p>
-              </div>
-
-              <div className="p-6 bg-accent/10 rounded-2xl border-2 border-accent">
-                <h3 className="text-xl font-bold mb-3 text-foreground">Youth Leadership</h3>
-                <p className="text-muted-foreground">
-                  Young people won't just take part: they'll lead. Youth-led committees will guide programme development so Social Factory meets the real needs of the community.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Values & Accountability */}
-          <div className="max-w-5xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-card p-8 rounded-2xl shadow-soft">
-                <Heart aria-hidden="true" className="h-12 w-12 mb-4 text-coral" />
-                <h2 className="text-2xl font-bold mb-4 text-foreground">Our Commitments</h2>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-coral mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Accessibility: Sliding scale fees, scholarships, and barrier-free access</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-coral mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Inclusion: Welcoming all backgrounds, identities, and abilities</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-coral mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Sustainability: Environmental and financial responsibility</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-coral mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Transparency: Open communication and accountability</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-card p-8 rounded-2xl shadow-soft">
-                <FileText aria-hidden="true" className="h-12 w-12 mb-4 text-cyan" />
-                <h2 className="text-2xl font-bold mb-4 text-foreground">Impact Reporting</h2>
-                <p className="text-muted-foreground mb-4">
-                  We measure and report on our impact regularly, tracking:
-                </p>
-                <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-cyan mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Social connection and loneliness metrics</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-cyan mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Wellbeing and mental health outcomes</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-cyan mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Skills developed and jobs created</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 rounded-full bg-cyan mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Community engagement and participation</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
+const Governance = () => (
+  <SitePage title="Governance | Social Factory" description="Social Factory is a mission-locked, not-for-profit social enterprise. Our mission, our legal status and who gets a say." path="/governance">
+      <section className="open leaf"><div className="in">
+        <h1 tabIndex={-1}>Who do we answer to?</h1>
+        <p className="dot sun">Our mission, and the people it’s for</p>
+        <p className="say">Social Factory is a mission-locked social enterprise. It exists for public benefit, not private profit.</p>
+      </div></section>
+      <section className="cream"><div className="in split">
+        <h2>What’s the mission?</h2>
+        <div className="txt mission"><p>Social Factory empowers people to connect through action sports, creative arts, and entrepreneurship, offering an accessible and educational environment free from everyday financial barriers.</p><p>We are committed to sustainable development by promoting youth entrepreneurship, equipping young people with employability skills, and providing a safe space to test business ideas.</p><p>At the heart of our mission is a commitment to wellbeing, ensuring it is supported and prioritised in every aspect of what we do.</p></div>
+      </div></section>
+      <section className="peach"><div className="in split">
+        <h2>What are we, legally?</h2>
+        <dl className="facts2">
+          <div><dt>Registered name</dt><dd>Social Factory Company Limited by Guarantee</dd></div>
+          <div><dt>Type</dt><dd>Irish not-for-profit company</dd></div>
+          <div><dt>CRO number</dt><dd>796481</dd></div>
+          <div><dt>Registered</dt><dd>2 September 2025</dd></div>
+          <div><dt>Founder and CEO</dt><dd>Jason O’Donovan</dd></div>
+          <div><dt>Charitable status</dt><dd>Not a registered charity. It’s a future step.</dd></div>
+        </dl>
+      </div></section>
+      <section className="green"><div className="in"><h2>Where does any surplus go?</h2><p className="big aside">Back in. Every surplus is reinvested in programmes, spaces and partnerships.</p></div></section>
+      <section className="cream"><div className="in">
+        <h2>Who’ll get a say?</h2>
+        <p className="lead">We’re at the start, so these are commitments and not a record.</p>
+        <div className="cols two">
+          <p><b>An advisory council.</b> Community members, young people and experts will guide strategy and check how we measure impact.</p>
+          <p><b>Members.</b> Surveys, town halls and feedback sessions will shape programmes, policies and the space itself.</p>
+          <p><b>Young people.</b> Youth-led committees will guide what we put on for young people.</p>
+          <p><b>Anyone who wants to look.</b> We’ll publish an impact report and open financial information every year.</p>
         </div>
-      </div>
+      </div></section>
+      <section className="ink end"><div className="in"><h2>Need to see more?</h2><p className="acts"><Link className="btn sun" to="/#briefing">Ask for the briefing</Link><Link to="/contact">Ask us a question</Link></p></div></section>
+  </SitePage>
+);
 
-      </main>
-
-      <Footer />
-    </div>;
-};
 export default Governance;

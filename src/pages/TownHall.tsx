@@ -11,7 +11,6 @@ import {
   LogOut,
   Globe,
   MapPin,
-  Megaphone,
   User,
   FlaskConical,
   Scale,
@@ -151,8 +150,8 @@ const TownHallContent = ({ user }: { user: SupaUser }) => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Town Hall — Member Dashboard | Social Factory"
-        description="Your Social Factory home: profile, noticeboards, democracy, research and the Social Lab, all in one place."
+        title="Town Hall | Social Factory"
+        description="Your Social Factory member account."
         path="/town-hall"
       />
       <Navbar />
@@ -174,11 +173,8 @@ const TownHallContent = ({ user }: { user: SupaUser }) => {
             </Badge>
           </div>
 
-          {/* 3 Section Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 gap-4 max-w-sm mx-auto">
             <SectionCard icon={User} title="My Profile" onClick={() => navigate("/profile")} />
-            <SectionCard icon={MapPin} title="Local Noticeboard" onClick={() => navigate("/local/noticeboard")} />
-            <SectionCard icon={Megaphone} title="Global Noticeboard" onClick={() => navigate("/noticeboard")} />
           </div>
 
           {/* Logout */}

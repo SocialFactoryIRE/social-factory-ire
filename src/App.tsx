@@ -3,12 +3,11 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import ScrollToTop from "@/components/ScrollToTop";
 import PageLayout from "@/components/PageLayout";
 import Index from "./pages/Index";
 const About = lazy(() => import("./pages/About"));
-const Programming = lazy(() => import("./pages/Programming"));
 const Science = lazy(() => import("./pages/Science"));
 const Join = lazy(() => import("./pages/Join"));
 const Register = lazy(() => import("./pages/Register"));
@@ -18,8 +17,6 @@ const ForgotPassword = lazy(() => import("./pages/ForgotPassword"));
 const ResetPassword = lazy(() => import("./pages/ResetPassword"));
 const Onboarding = lazy(() => import("./pages/Onboarding"));
 const TownHall = lazy(() => import("./pages/TownHall"));
-const Noticeboard = lazy(() => import("./pages/Noticeboard"));
-const LocalNoticeboard = lazy(() => import("./pages/LocalNoticeboard"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Governance = lazy(() => import("./pages/Governance"));
 const SocialLab = lazy(() => import("./pages/SocialLab"));
@@ -27,17 +24,13 @@ const PersonalityTest = lazy(() => import("./pages/PersonalityTest"));
 const PersonalityResult = lazy(() => import("./pages/PersonalityResult"));
 const CultureTest = lazy(() => import("./pages/CultureTest"));
 const CultureResult = lazy(() => import("./pages/CultureResult"));
-const Democracy = lazy(() => import("./pages/Democracy"));
-const ProposalDetail = lazy(() => import("./pages/ProposalDetail"));
 const Research = lazy(() => import("./pages/Research"));
 const Profile = lazy(() => import("./pages/Profile"));
 const SuggestedConnects = lazy(() => import("./pages/SuggestedConnects"));
-const NebFestival = lazy(() => import("./pages/NebFestival"));
 const CheckEmail = lazy(() => import("./pages/CheckEmail"));
 const OAuthConsent = lazy(() => import("./pages/OAuthConsent"));
 const NotFound = lazy(() => import("./pages/NotFound"));
-const BackTheBuilding = lazy(() => import("./pages/BackTheBuilding"));
-import Chatbot from "@/components/Chatbot";
+const Privacy = lazy(() => import("./pages/Privacy"));
 
 // Admin imports
 import AdminGuard from "@/components/admin/AdminGuard";
@@ -90,7 +83,7 @@ const App = () => (
               <Routes>
                 <Route path="/" element={<Index />} />
                 <Route path="/about" element={<About />} />
-                <Route path="/programming" element={<Programming />} />
+                <Route path="/programming" element={<Navigate to="/about" replace />} />
                 <Route path="/science" element={<Science />} />
                 <Route path="/join" element={<Join />} />
                 <Route path="/register" element={<Register />} />
@@ -101,8 +94,8 @@ const App = () => (
                 <Route path="/reset-password" element={<ResetPassword />} />
                 <Route path="/onboarding" element={<Onboarding />} />
                 <Route path="/town-hall" element={<TownHall />} />
-                <Route path="/noticeboard" element={<Noticeboard />} />
-                <Route path="/local/noticeboard" element={<LocalNoticeboard />} />
+                <Route path="/noticeboard" element={<Navigate to="/town-hall" replace />} />
+                <Route path="/local/noticeboard" element={<Navigate to="/town-hall" replace />} />
                 <Route path="/social-lab" element={<SocialLab />} />
                 <Route path="/social-lab/test" element={<PersonalityTest />} />
                 <Route path="/social-lab/result" element={<PersonalityResult />} />
@@ -110,20 +103,20 @@ const App = () => (
                 <Route path="/culture-result" element={<CultureResult />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/governance" element={<Governance />} />
-                <Route path="/democracy" element={<Democracy />} />
-                <Route path="/democracy/proposals/:id" element={<ProposalDetail />} />
+                <Route path="/democracy" element={<Navigate to="/town-hall" replace />} />
+                <Route path="/democracy/proposals/:id" element={<Navigate to="/town-hall" replace />} />
                 <Route path="/research" element={<Research />} />
                 <Route path="/profile" element={<Profile />} />
                 <Route path="/suggested-connects" element={<SuggestedConnects />} />
-                <Route path="/neb-festival-questions" element={<NebFestival />} />
-                <Route path="/back-the-building" element={<BackTheBuilding />} />
+                <Route path="/neb-festival-questions" element={<Navigate to="/" replace />} />
+                <Route path="/back-the-building" element={<Navigate to="/#briefing" replace />} />
+                <Route path="/privacy" element={<Privacy />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </PageLayout>
           } />
         </Routes>
         </Suspense>
-        <Chatbot />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

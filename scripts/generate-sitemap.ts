@@ -14,16 +14,14 @@ interface SitemapEntry {
 const entries: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/about", changefreq: "monthly", priority: "0.9" },
-  { path: "/programming", changefreq: "monthly", priority: "0.9" },
   { path: "/science", changefreq: "monthly", priority: "0.8" },
   { path: "/research", changefreq: "monthly", priority: "0.7" },
   { path: "/governance", changefreq: "monthly", priority: "0.6" },
   { path: "/join", changefreq: "monthly", priority: "0.8" },
   { path: "/contact", changefreq: "yearly", priority: "0.6" },
-  { path: "/back-the-building", changefreq: "monthly", priority: "0.9" },
-  { path: "/neb-festival-questions", changefreq: "weekly", priority: "0.7" },
   { path: "/register", changefreq: "yearly", priority: "0.5" },
   { path: "/login", changefreq: "yearly", priority: "0.3" },
+  { path: "/privacy", changefreq: "yearly", priority: "0.3" },
 ];
 
 function generateSitemap(items: SitemapEntry[]) {

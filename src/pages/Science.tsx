@@ -1,343 +1,71 @@
-import Seo from "@/components/Seo";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import { BookOpen, TrendingUp, Users, Award, ExternalLink } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import SitePage from "@/components/SitePage";
 import { Link } from "react-router-dom";
+import { bar } from "@/lib/bar";
 
-const Science = () => {
-  return (
-    <div className="min-h-screen">
-      <Seo title="Our Research — Social Factory" description="The evidence behind Social Factory: loneliness, physical activity and youth wellbeing data from national and EU research." path="/science" />
-      <Navbar />
-      <main id="main">
-
-      <div className="pt-24 pb-20  relative overflow-hidden">
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
-          {/* Hero */}
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6 text-foreground">
-              The Evidence Is Clear
-            </h1>
-            <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              Social Factory is built on a growing body of national and international research.
-              The case for preventative, community-based social infrastructure has never been stronger  
-              and Europe's own data makes it urgent.
-            </p>
-          </div>
-
-          {/* Ireland's Data, Healthy Ireland 2024 */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="text-center mb-12">
-              <TrendingUp aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-coral" />
-              <h2 className="text-4xl font-bold mb-4 text-foreground">Ireland's Wellbeing Crisis</h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                Drawn from national Irish research — the EU Loneliness Survey (JRC), Healthy Ireland 2024, and the CSO Irish Health Survey 2025.
-              </p>
-              <a
-
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2" href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">
-                
-                Sources: EU Loneliness Survey (JRC) 2022 · Healthy Ireland 2024 · CSO 2025 <ExternalLink aria-hidden="true" className="h-3 w-3" />
-              </a>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6 mb-6">
-              <div className="bg-coral/10 p-8 rounded-2xl border-2 border-coral">
-                <div className="flex items-start gap-4">
-                  <div className="text-4xl font-extrabold text-ink shrink-0">1 in 5</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Feel Lonely Most or All of the Time</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      One in five people in Ireland feel lonely most or all of the time — the highest rate in the EU,
-                      where the average is 13%. (EU Loneliness Survey, JRC, 2022)
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-sky/10 p-8 rounded-2xl border-2 border-sky">
-                <div className="flex items-start gap-4">
-                  <div className="text-4xl font-extrabold text-ink shrink-0">41%</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Meet Physical Activity Guidelines</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      Only 41% of adults meet the National Physical Activity Guidelines — down from 46% in 2019 —
-                      leaving most of the population at elevated risk of poor physical and mental health outcomes.
-                      (Healthy Ireland Survey 2024)
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-mint/10 p-8 rounded-2xl border-2 border-mint">
-                <div className="flex items-start gap-4">
-                  <div className="text-4xl font-extrabold text-ink shrink-0">1 in 10</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Experienced Depression in the Past Year</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      One in ten adults (10.4%) reported experiencing depression in the past 12 months, with
-                      community-based supports remaining unevenly distributed across regions. (CSO Irish Health Survey 2025)
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-accent/10 p-8 rounded-2xl border-2 border-accent">
-                <div className="flex items-start gap-4">
-                  <div className="text-4xl font-extrabold text-ink shrink-0">Up to 15</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Cigarettes a Day</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      Loneliness carries a mortality risk comparable to smoking up to 15 cigarettes a day. (US Surgeon General, 2023)
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-ink p-8 rounded-2xl text-center">
-              <p className="text-lg text-cream font-medium leading-relaxed max-w-[70ch] mx-auto">
-                "Poor mental health and loneliness are not inevitable, they are preventable.
-                The evidence consistently points to participation, connection, and community as the most
-                powerful protective factors available."
-              </p>
-              <p className="text-cream/80 text-sm mt-3">  Healthy Ireland Framework</p>
-            </div>
-          </div>
-
-          {/* Pathways to Wellbeing */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="text-center mb-12">
-              <Award aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-secondary" />
-              <h2 className="text-4xl font-bold mb-4 text-foreground">Aligned with National Policy</h2>
-              <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-                Social Factory is designed in direct alignment with <strong>Pathways to Wellbeing:
-                Ireland's National Mental Health Promotion Plan 2024–2030</strong>
-              </p>
-              <a
-                href="https://www.gov.ie/en/publication/pathways-to-wellbeing/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
-                
-                Source: Department of Health, Ireland <ExternalLink aria-hidden="true" className="h-3 w-3" />
-              </a>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-6 mb-10">
-              <div className="p-6 bg-card rounded-2xl shadow-soft border-2 border-primary">
-                <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mb-4">
-                  <span className="text-[#006246] font-bold text-lg">1</span>
-                </div>
-                <h3 className="text-lg font-bold mb-2 text-foreground">Promote Positive Mental Health</h3>
-                <p className="text-sm text-muted-foreground">
-                  Pathways to Wellbeing calls for population-level mental health promotion through participatory
-                  community programmes. Social Factory delivers this through structured, accessible activity across all four domains.
-                </p>
-              </div>
-              <div className="p-6 bg-card rounded-2xl shadow-soft border-2 border-secondary">
-                <div className="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center mb-4">
-                  <span className="text-[#006246] font-bold text-lg">2</span>
-                </div>
-                <h3 className="text-lg font-bold mb-2 text-foreground">Reduce Stigma & Increase Access</h3>
-                <p className="text-sm text-muted-foreground">
-                  The Plan prioritises reducing barriers to mental health support. Social Factory embeds
-                  clinical and wellness professionals directly within community activity spaces, normalising
-                  care through participation rather than clinical referral.
-                </p>
-              </div>
-              <div className="p-6 bg-card rounded-2xl shadow-soft border-2 border-accent">
-                <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center mb-4">
-                  <span className="text-ink font-bold text-lg">3</span>
-                </div>
-                <h3 className="text-lg font-bold mb-2 text-foreground">Target Vulnerable Groups</h3>
-                <p className="text-sm text-muted-foreground">
-                  Pathways to Wellbeing highlights young people, older adults, and socioeconomically
-                  disadvantaged groups as priority populations. Our tiered concession membership and
-                  social prescribing pathway directly address these groups.
-                </p>
-              </div>
-            </div>
-
-            <div className="bg-mint/10 border-2 border-mint rounded-2xl p-8">
-              <h3 className="text-xl font-bold mb-3 text-foreground max-w-[70ch]">Social Prescribing, A National Priority</h3>
-              <p className="text-ink-soft leading-relaxed max-w-[70ch]">
-                Pathways to Wellbeing 2024–2030 identifies social prescribing, where GPs and community
-                health workers refer patients to non-clinical community activities, as a key intervention
-                for reducing pressure on mental health services. Social Factory is designed to be a
-                primary social prescribing destination, with a dedicated concession
-                membership tier for referred participants.
-              </p>
-            </div>
-          </div>
-
-          {/* Planet Youth */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="text-center mb-12">
-              <BookOpen aria-hidden="true" className="h-16 w-16 mx-auto mb-6 text-accent" />
-              <h2 className="text-4xl font-bold mb-4 text-foreground">Planet Youth, Proven at Scale</h2>
-              <p className="text-lg text-muted-foreground">
-                Regional data from Planet Youth West — over 6,500 young people across Galway, Mayo & Roscommon — alongside national HBSC Ireland findings. We use it as the closest regional reference and will add Cork data as it becomes available.
-
-              </p>
-              <a
-                href="https://west.planetyouth.ie"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center min-h-[44px] gap-1 text-sm text-primary hover:underline mt-2">
-                
-                Source: Planet Youth West Ireland 2024 <ExternalLink aria-hidden="true" className="h-3 w-3" />
-              </a>
-            </div>
-
-            <div className="space-y-6">
-              <div className="bg-sky/10 p-8 rounded-2xl border-2 border-sky">
-                <div className="flex items-start gap-4">
-                  <div className="text-3xl font-bold text-ink shrink-0">31%</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Drunk in the Last Month</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      Nearly one in three 15–16 year olds reported being drunk at least once in the past 30 days.
-                      Where the Planet Youth model has been implemented, providing structured alternatives, these
-                      figures have fallen dramatically over time.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-mint/10 p-8 rounded-2xl border-2 border-mint">
-                <div className="flex items-start gap-4">
-                  <div className="text-3xl font-bold text-ink shrink-0">39%</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">4+ Hours Daily on Social Media</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      Nearly four in ten young people spend four or more hours a day on social media, strongly
-                      correlated with poorer sleep, lower wellbeing scores, and reduced face-to-face connection.
-                      (Planet Youth West 2024)
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-peach/10 p-8 rounded-2xl border-2 border-coral">
-                <div className="flex items-start gap-4">
-                  <div className="text-3xl font-bold text-ink shrink-0">36%</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Low Mood or At Risk of Depression</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      More than a third of children score for low mood or risk of depression on the WHO-5 Well-Being
-                      Index, rising among girls and older children. (HBSC Ireland 2022, national)
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-accent/10 p-8 rounded-2xl border-2 border-accent">
-                <div className="flex items-start gap-4">
-                  <div className="text-3xl font-bold text-ink shrink-0">20%</div>
-                  <div>
-                    <h3 className="text-xl font-bold mb-2 text-foreground">Feel Lonely Most or All of the Time</h3>
-                    <p className="text-ink-soft max-w-[70ch]">
-                      One in five children report feeling lonely most of the time or always — the same rate seen among
-                      Irish adults, underlining that disconnection spans every generation. (HBSC Ireland 2022)
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Frameworks */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-card p-8 rounded-2xl shadow-soft border-2 border-primary">
-                <BookOpen aria-hidden="true" className="h-12 w-12 mb-4 text-primary" />
-                <h2 className="text-2xl font-bold mb-4 text-foreground">New European Bauhaus</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  Social Factory aligns with the EU's New European Bauhaus initiative, integrating
-                  sustainability, inclusion, and beauty into our physical design and programming.
-                  We create spaces that are not just functional but inspiring, because environment
-                  shapes behaviour, and beauty encourages people to stay, return, and belong.
-                </p>
-              </div>
-              <div className="bg-card p-8 rounded-2xl shadow-soft border-2 border-secondary">
-                <Users aria-hidden="true" className="h-12 w-12 mb-4 text-secondary" />
-                <h2 className="text-2xl font-bold mb-4 text-foreground">Lundy Model of Participation</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  Our approach to community engagement is structured around the Lundy Model of Participation  
-                  ensuring the people we serve have real Space to express views, genuine Voice in programme design,
-                  and meaningful Influence over decisions that affect them. Participation is not an add-on at
-                  Social Factory; it is foundational.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Impact Measurement */}
-          <div className="max-w-5xl mx-auto mb-20">
-            <div className="bg-yellow-light p-12 rounded-3xl shadow-hover">
-              <Users aria-hidden="true" className="h-16 w-16 mb-6 text-foreground" />
-              <h2 className="text-3xl font-bold mb-6 text-foreground">How We Measure Impact</h2>
-              <div className="grid md:grid-cols-3 gap-6">
-                <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-primary">
-                  <h3 className="font-bold text-lg mb-2 text-foreground">Social Connection</h3>
-                  <p className="text-sm text-muted-foreground">
-                    A validated connectedness scale tracking loneliness, belonging and peer relationships across every age group.
-                  </p>
-                </div>
-                <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-secondary">
-                  <h3 className="font-bold text-lg mb-2 text-foreground">Wellbeing Outcomes</h3>
-                  <p className="text-sm text-muted-foreground">
-                    SWEMWBS wellbeing scores (a 3-point change is our threshold) and ONS life satisfaction, alongside physical and mental health measures.
-                  </p>
-                </div>
-                <div className="bg-card p-6 rounded-2xl shadow-soft border-2 border-accent">
-                  <h3 className="font-bold text-lg mb-2 text-foreground">Community Participation</h3>
-                  <p className="text-sm text-muted-foreground">
-                    Engagement frequency, cross-domain activity, volunteer hours, and qualitative participant
-                    voice data gathered through the Lundy framework. We'll also track GP and emergency department use where members consent.
-                  </p>
-                </div>
-              </div>
-              <p className="text-foreground/80 mt-6 text-sm">
-                All findings will be made publicly available to support replication across Europe.
-                We conduct research <em>with</em> our community, not <em>on</em> it.
-              </p>
-            </div>
-          </div>
-
-          {/* CTA */}
-          <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-4 text-foreground">
-              Built on Evidence. Designed for People.
-            </h2>
-            <p className="text-lg text-muted-foreground mb-8">
-              If you're a funder, researcher, or policy maker interested in Social Factory's evidence base,
-              we'd love to talk.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="font-semibold">
-                <Link to="/contact">Get in Touch</Link>
-              </Button>
-              <Button asChild variant="outline" size="lg" className="font-semibold">
-                <Link to="/join">Join the Movement</Link>
-              </Button>
-            </div>
-          </div>
-
+const Science = () => (
+  <SitePage title="The evidence | Social Factory" description="What Irish and European research says about loneliness, wellbeing and young people, with a source for every figure." path="/science">
+      <section className="open teal"><div className="in">
+        <h1 tabIndex={-1}>How do we know?</h1>
+        <p className="dot ink">The research is public, and here it is</p>
+        <p className="say">Every figure on this page links to where it came from. Where the data has gaps, we say so.</p>
+      </div></section>
+      <section className="white"><div className="in">
+        <h2>How are adults doing?</h2>
+        <div className="stats">
+          <div className="stat"><p className="n">20%</p><p className="t">feel lonely most or all of the time. It’s the highest rate in the EU.</p>
+            <p className="bar" style={bar(20)}><span>Ireland, 20%</span></p><p className="bar thin" style={bar(13)}><span>EU average, 13%</span></p>
+            <p className="cite"><a href="https://joint-research-centre.ec.europa.eu/projects-and-activities/survey-methods-and-analysis-centre/loneliness/loneliness-prevalence-eu_en">EU Loneliness Survey (JRC), 2022</a></p></div>
+          <div className="stat"><p className="n">41%</p><p className="t">meet the National Physical Activity Guidelines. That’s down from 46% in 2019.</p>
+            <p className="bar" style={bar(41)}><span>2024, 41%</span></p><p className="bar thin" style={bar(46)}><span>2019, 46%</span></p>
+            <p className="cite"><a href="https://www.gov.ie/en/publication/d1ab3-healthy-ireland-survey-2024">Healthy Ireland Survey, 2024</a></p></div>
+          <div className="stat"><p className="n">10.4%</p><p className="t">had depression in the past 12 months. That’s one adult in ten.</p>
+            <p className="bar" style={bar(10.4)}></p>
+            <p className="cite"><a href="https://www.cso.ie/en/releasesandpublications/ep/p-ihsmr/irishhealthsurvey-mainresults2025/">CSO Irish Health Survey, 2025</a></p></div>
         </div>
-      </div>
-
-      </main>
-
-      <Footer />
-    </div>);
-
-};
+        <p className="big aside">Loneliness carries a mortality risk comparable to smoking up to 15 cigarettes a day.</p><p className="cite"><a href="https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf">US Surgeon General, 2023</a></p>
+      </div></section>
+      <section className="peach"><div className="in">
+        <h2>And young people?</h2>
+        <div className="stats four">
+          <div className="stat"><p className="n">36%</p><p className="t">of children show low mood or are at risk of depression.</p><p className="bar" style={bar(36)}></p><p className="cite"><a href="https://www.ugal.ie/media/healthpromotionresearchcentre/hbscdocs/nationalreports/HBSC-2022-National-Report.pdf">HBSC Ireland, 2022</a></p></div>
+          <div className="stat"><p className="n">20%</p><p className="t">of children feel lonely most of the time or always.</p><p className="bar" style={bar(20)}></p><p className="cite"><a href="https://www.ugal.ie/media/healthpromotionresearchcentre/hbscdocs/nationalreports/HBSC-2022-National-Report.pdf">HBSC Ireland, 2022</a></p></div>
+          <div className="stat"><p className="n">39%</p><p className="t">of young people spend four or more hours a day on social media.</p><p className="bar" style={bar(39)}></p><p className="cite"><a href="https://b2find.eudat.eu/dataset/bec98493-23aa-5f5b-ae39-72fe4c551e96">Planet Youth West, 2024</a></p></div>
+          <div className="stat"><p className="n">31%</p><p className="t">of 15 and 16 year olds were drunk in the last month.</p><p className="bar" style={bar(31)}></p><p className="cite"><a href="https://b2find.eudat.eu/dataset/bec98493-23aa-5f5b-ae39-72fe4c551e96">Planet Youth West, 2024</a></p></div>
+        </div>
+        <p className="note">Planet Youth West covers about 6,500 young people in Galway, Mayo and Roscommon. It’s the closest regional picture we have, not a national one.</p>
+      </div></section>
+      <section className="green"><div className="in split">
+        <h2>So what works?</h2>
+        <div className="txt">
+          <p className="lead">Getting there early, with friends and something good to do.</p>
+          <p>Planet Youth is the prevention model Iceland has used since 1998. It points to two places where change counts most: who young people spend time with, and what they have to do in their free time.</p>
+          <p>That’s why we’re designing a place and not a campaign.</p>
+          <p className="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6918020">Read about the Icelandic model</a></p>
+        </div>
+      </div></section>
+      <section className="cream"><div className="in">
+        <h2>Does it fit national policy?</h2>
+        <blockquote className="policy"><p>Strengthen community belonging and connectedness</p><footer>A goal of <a href="https://www.gov.ie/en/department-of-health/publications/pathways-to-wellbeing-national-mental-health-promotion-plan">Pathways to Wellbeing</a>, Ireland’s National Mental Health Promotion Plan 2024–2030</footer></blockquote>
+        <div className="cols">
+          <p><b>Social prescribing.</b> The plan wants it to reach more people. We’re designing somewhere it can send them.</p>
+          <p><b>New European Bauhaus.</b> The EU’s movement for places that are sustainable, inclusive and beautiful. We presented our model at its 2026 festival.</p>
+          <p><b>The Lundy Model.</b> A way to give young people a real say: space to speak, a voice, someone listening, and influence on what happens next.</p>
+        </div>
+      </div></section>
+      <section className="yellow"><div className="in split">
+        <h2>How will we know it’s working?</h2>
+        <div className="txt">
+          <p className="lead">We’ll measure it with scales other people already trust.</p>
+          <ul className="plain">
+            <li><b>Wellbeing:</b> a short, widely used questionnaire called SWEMWBS, where we’ll count a change of 3 points, and a standard question on life satisfaction.</li>
+            <li><b>Connection:</b> a recognised scale for how connected people feel. We’re still choosing which one.</li>
+            <li><b>Health services:</b> GP and emergency department use, where members agree to share it.</li>
+          </ul>
+          <p>We’ll only publish a social return figure if someone independent has checked it, and we’ll show it as a range.</p>
+        </div>
+      </div></section>
+      <section className="ink end"><div className="in"><h2>Working on this too?</h2><p className="acts"><Link className="btn sun" to="/contact">Talk to us</Link><Link to="/#briefing">Ask for the briefing</Link></p></div></section>
+  </SitePage>
+);
 
 export default Science;
