@@ -58,7 +58,6 @@ const BackTheBuilding = () => (
         <Section title="Backing so far">
           <ul className="list-disc pl-6 space-y-2">
             <li>Partner, alongside Cork City Council and University College Cork, in REGEN-AGE FARMS, a submitted Horizon Europe (New European Bauhaus) proposal.</li>
-            <li>Partner in an Interreg NPA application.</li>
             <li>Awarded a LEO Feasibility Grant.</li>
             <li>Presented the model at the New European Bauhaus Festival, June 2026.</li>
             <li>Founder completed the ESIC Social Innovation Accelerator Pilot (Erasmus+), 2026.</li>
