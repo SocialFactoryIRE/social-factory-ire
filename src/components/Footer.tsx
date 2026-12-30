@@ -25,6 +25,9 @@ const Footer = () => (
         <p className="legal">
           © {new Date().getFullYear()} Social Factory CLG, a not-for-profit company limited by guarantee. CRO no. 796481.
         </p>
+        <p className="legal credit">
+          Website design by <a href="https://www.wednesdaywebsites.ie">Wednesday Websites</a>
+        </p>
       </div>
     </footer>
   </div>

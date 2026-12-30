@@ -4,7 +4,7 @@
 @font-face { font-family: Albert; src: url("/site/albert.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 html { scroll-padding-top: 68px; }
 .sfx-bar { position: sticky; top: 0; z-index: 50; }
-.sfx main { overflow-x: clip; }
+.sfx main { overflow-x: clip; background: var(--yellow); }
 .sfx {
   color-scheme: light;
   --yellow:#ffcd1a;
@@ -760,6 +760,12 @@ html { scroll-padding-top: 68px; }
 .sfx .legal {
   font-size: .9375rem;
   color: var(--stone);
+}
+.sfx .credit a {
+  display: inline-block;
+  padding: 10px 0;
+  color: var(--white);
+  font-weight: 600;
 }
 @media (min-width: 861px) {
   .sfx .progress h2 {
